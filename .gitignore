@@ -9,3 +9,10 @@ Thumbs.db
 deploy/
 .wrangler/
 project-id
+
+# The Android build: the APK output, the intermediate classes and the local signing key. The key is
+# a personal key for sideloading, so it stays out of the repository; `npm run apk` makes one when it
+# is absent, and keeps the intermediate classes out too.
+apk/
+android/build/
+android/attendance.keystore

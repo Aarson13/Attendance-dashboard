@@ -50,6 +50,23 @@ The tracker alone needs no build at all - `npm run serve:tracker` serves this fo
 
 ---
 
+## The Android app
+
+```bash
+bash android/install-sdk.bat   # once: the SDK licences, platforms;android-35 and build-tools;35.0.0
+npm run apk                    # apk/attendance-dashboard.apk + apk/attendance-dashboard-apk.zip
+```
+
+The APK is one Activity around a WebView (`android/java/.../MainActivity.java`) that opens the
+deployed address, and asks for it on the first run. Attendance stays in the site's own database,
+so the phone app and the website are always the same code and the same semester. The APK adds the
+three things a page cannot do alone: the photo picker the timetable OCR tab opens, saving exports
+to the phone's Downloads folder, and the Back button.
+
+It is built with the SDK's command line tools only (aapt2, d8, zipalign, apksigner), so there is no
+Gradle wrapper and no plug-in download; `android/install-sdk.bat` fetches the two SDK packages once.
+`android/INSTALL.txt` holds the phone and laptop steps and ships inside the zip.
+
 ## Tech
 
 | Concern | Choice | Why |

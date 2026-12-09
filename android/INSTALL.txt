@@ -1,0 +1,58 @@
+ATTENDANCE DASHBOARD - how to install
+=====================================
+
+The zip holds two files:
+
+  attendance-dashboard.apk   the app for an Android phone (Android 10 or newer)
+  INSTALL.txt                this file
+
+The app does not keep attendance on the phone. It opens your deployed dashboard and uses the same
+database as the website, so the phone and the laptop see one semester.
+
+
+BEFORE YOU INSTALL
+------------------
+The dashboard must already be online. You need its address, the one you open in a browser, for
+example https://your-project.pages.dev
+
+If the site is not online yet, deploy it first (see the project README, "Where your data lives").
+
+
+PHONE (Android)
+---------------
+1. Copy attendance-dashboard.apk to the phone, or download it there.
+2. Tap the file. If Android asks, allow "Install unknown apps" for your browser or file manager.
+3. Open "Attendance" from your app list.
+4. The app asks for the address of your dashboard. Type it and press "Open dashboard".
+   A bare address such as your-project.pages.dev works; the app adds https:// and /app.html.
+5. Mark a class. The topbar chip must say "saved". That means the phone reached the database.
+
+The address is kept on the phone. To change it, or to recover from a mistyped one, open the app
+without a working address: it shows the address screen again.
+
+The phone needs internet. "Export everything" in Settings saves a JSON file to the phone's
+Downloads folder, and the app tells you when it has saved it.
+
+A second phone: install the same APK and type the same address. To see the same semester, press
+Show space id & key on both (Settings -> Sync) and join the space on the second phone. Without
+that, each phone gets its own space.
+
+
+LAPTOP (Windows, Mac, Linux)
+----------------------------
+There is no APK for a laptop. Use the browser:
+
+1. Open your deployed dashboard address in Chrome or Edge.
+2. Press the install icon in the address bar, or open the menu and choose "Install attendance
+   dashboard". It then opens in its own window, like an app.
+3. Press Show space id & key (Settings -> Sync) and use the same space on the phone, so both see
+   one semester.
+
+Firefox has no install option; the site still works in a normal tab.
+
+
+WHAT IS INSIDE THE APK
+----------------------
+One screen: a WebView that opens the dashboard address, plus the three things a web page cannot do
+alone: the photo picker for timetable OCR, saving exported files to Downloads, and the Back button.
+No attendance data is stored in the app.

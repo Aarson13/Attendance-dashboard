@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The Android shell. It holds no app logic: the dashboard lives on the site, and this app opens that
+  address in a WebView so the phone app and the website always run the same code and write to the
+  same database. Nothing about attendance is kept inside the APK.
+
+  minSdk 29 (Android 10): the export files are written through MediaStore.Downloads, which exists
+  from Android 10 on, so no storage permission is ever asked for.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.aaradhya.attendance"
+    android:versionCode="1"
+    android:versionName="1.0">
+
+  <uses-permission android:name="android.permission.INTERNET" />
+
+  <application
+      android:label="@string/app_name"
+      android:icon="@drawable/ic_launcher"
+      android:theme="@style/AppTheme"
+      android:hardwareAccelerated="true"
+      android:allowBackup="true"
+      android:usesCleartextTraffic="true">
+
+    <activity
+        android:name=".MainActivity"
+        android:exported="true"
+        android:launchMode="singleTask"
+        android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboardHidden|uiMode"
+        android:windowSoftInputMode="adjustResize">
+
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+      </intent-filter>
+    </activity>
+  </application>
+</manifest>

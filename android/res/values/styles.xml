@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- No action bar: the page draws its own topbar. The colours match the app's dark theme, so the
+       system bars and the first frame do not flash white while the WebView boots. -->
+  <style name="AppTheme" parent="@android:style/Theme.Material.NoActionBar">
+    <item name="android:windowBackground">#0F1216</item>
+    <item name="android:statusBarColor">#0F1216</item>
+    <item name="android:navigationBarColor">#0F1216</item>
+    <item name="android:windowLightStatusBar">false</item>
+  </style>
+</resources>

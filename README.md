@@ -11,9 +11,9 @@ interaction pulls the document, applies the change and writes it back, so the da
 source of truth. Nothing about your attendance is stored in the browser.
 
 Both are built around one rule: **you need `p` % attendance in every subject** (`p` defaults to 75%
-and is editable). Every number on screen comes from the same formulas, and the academic calendar is
-*scraped* from the college's PDF rather than typed in by hand - with OCR kept as the fallback for
-notice-board photos.
+and is editable). Every number on screen comes from the same formulas, and each student uploads
+their own college calendar (CSV, ICS, JSON or a photo/screenshot) so holidays and exam days work
+for any college.
 
 ---
 
@@ -79,7 +79,7 @@ Gradle wrapper and no plug-in download; `android/install-sdk.bat` fetches the tw
 | OCR | Tesseract.js from a CDN, only loaded when you press *Run OCR* | images are processed in your browser, never uploaded |
 | Storage | one JSON document in the site's Cloudflare D1 database | no setup, no account; every tap pulls, merges and writes it back |
 | Sync | `js/sync.js` over the site's own `/api` | pull-merge-push per interaction, with rev conflict handling and no credentials in the document |
-| Calendar | `scripts/sync-calendar.mjs` (Node + `pdfjs-dist`) | the calendar is scraped from the official PDF, then imported |
+| Calendar | In-app CSV / ICS / JSON / image upload, plus optional `scripts/sync-calendar.mjs` (Node + `pdfjs-dist`) | works for any college without bundled data |
 | Post-build | `scripts/copy-tracker.mjs` | the tracker has no build step, so the home page's build copies it into `dist/` |
 
 Interaction contract, worth knowing before editing any view: **one `data-act` attribute, two event
@@ -293,10 +293,10 @@ One object, exported as `{ app, version, exportedAt, data }`:
    period and the next, and counts once). Periods are editable under *Edit periods*.
    For bulk entry, describe the week in English in the **Quick add** box at the top of the tab
    (`CS2001 Mon 9-10, Wed 11-12`, `Mon: CS2001, MA2002, CS2005`); see below.
-3. **Calendar** - set the semester dates, press **Import this calendar** to load the scraped
-   Manipal snapshot, or add/import entries yourself (CSV/ICS/OCR). Types: holiday, exam period
-   (no classes), classes suspended, and *extra working day / swapped timetable* (with the weekday it
-   follows).
+3. **Calendar** - set the semester dates, then upload your college calendar (CSV, .ics, JSON or a
+   photo/screenshot) or add entries by hand. Types: holiday, exam period (no classes), classes
+   suspended, and *extra working day / swapped timetable* (with the weekday it follows). Nothing is
+   preloaded, so any college can use it.
 4. **Today** - one tap per class: **Present / Absent / Leave / Cancelled**. Tap the same button again
    to clear it. Move with ◀ ▶ or pick any date to fix past days. *Add an extra class* records
    make-up classes that aren't in the timetable.
@@ -312,9 +312,10 @@ One object, exported as `{ app, version, exportedAt, data }`:
 ## Sample data
 
 - **In the app:** Settings → *Load sample semester* builds 7 subjects, a Mon–Sat timetable with two
-  labs, the scraped Manipal calendar (holidays, MTE/ETE windows, two swapped "Friday timetable"
-  days) and ~2½ months of deterministic attendance - including one subject below the threshold, one
-  borderline, cancelled classes, a medical-leave mark and two extra classes.
+  labs, a generic sample college calendar (holidays, exam windows, swapped days) and ~2½ months of
+  deterministic attendance - including one subject below the threshold, one borderline, cancelled
+  classes, a medical-leave mark and two extra classes. The landing page's **View demo** opens the
+  same sample in memory.
 - **On disk:** [`samples/sample-data.json`](samples/sample-data.json) is the same dataset as a
   backup file - import it via Settings → *Import backup / calendar JSON*.
   Regenerate both files with `npm run samples`.
@@ -322,40 +323,34 @@ One object, exported as `{ app, version, exportedAt, data }`:
 
 ---
 
-## Academic calendar: scrape first, OCR as the fallback
+## College calendar: upload your own
 
-The calendar is the one input that changes outside the app, so it is scraped rather than typed:
+The Calendar tab has an **Upload your college calendar** card. No college's calendar is bundled -
+students upload their own:
+
+- **CSV** - columns `type,start,end,title,swap_day` (template downloadable in the app).
+- **.ics** - export from Google Calendar, Outlook or the college portal.
+- **JSON** - a calendar snapshot with an `entries` list.
+- **Photo or screenshot** - OCR reads notices and circulars into an editable review table; nothing
+  is saved until you press *Confirm*.
+
+Uploads never overwrite existing entries and are deduplicated on type + dates + title. Anything an
+upload gets wrong is fixable by hand in the Calendar tab.
+
+**Optional helper for PDF calendars:** if your college publishes a month-grid PDF, the script can
+turn it into a JSON snapshot:
 
 ```bash
 npm run sync:calendar -- \
-  --url "https://jaipur.manipal.edu/img/pdf/academicrules/AC-calender-2026-27.pdf" \
-  --label muj-2026-27 --year 2026 --first-month JULY \
-  --emit-js js/manipal-calendar.js
+  --url "https://yourcollege.edu/academic-calendar.pdf" \
+  --label my-college-2026-27 --year 2026 --first-month JULY \
+  --title "My College Academic Calendar 2026-27"
 ```
 
-The script downloads the PDF (or an HTML calendar), reconstructs the month grid from the PDF's text
-coordinates, and writes:
-
-- `data/<label>.json` - importable: holidays, exam windows, swapped-timetable days, semester windows
-- `data/<label>.days.txt` - the raw day-by-day dump, for eyeballing before you trust it
-- `js/manipal-calendar.js` - the offline `<script>` bundle the app offers as *Bundled* in the
-  Calendar tab (regenerate it with `--emit-js` and reload the page)
-
-It prints warnings instead of guessing: duplicate festival labels, missing markers, unscannable
-PDFs. Anything it gets wrong is fixable by hand in the Calendar tab - the import never overwrites
-your existing entries, and entries are deduplicated on type + dates + title.
-
-**Bundled snapshot:** Manipal University Jaipur's official *Academic Calendar 2026-27* (odd semester
-23 Jul – 13 Nov 2026; MTE 18–25 Sep; ETE 18 Nov – 2 Dec; two "Friday timetable" swap days on 10 Sep
-and 14 Oct). Scraped 2026-10-12; the exact source URL and fetch date are shown in the app.
-
-**MIT Manipal:** its calendar page currently publishes 2025-26 only
-(<https://www.manipal.edu/mit/mit-experience/academic-calendar.html>). Point the same command at
-that PDF (or at whichever campus applies) when a 2026-27 file appears - no code changes needed.
-
-**Fallback for notices (OCR):** photos of holiday lists and circulars can be read in the Calendar
-tab. Dates are parsed into a review table (type / from / to / title, all editable, each row
-deselectable) and nothing is saved until you press *Confirm*.
+It downloads the PDF (or an HTML calendar), reconstructs the grid from the PDF's text coordinates,
+and writes `data/<label>.json` (upload it in the Calendar tab) plus `data/<label>.days.txt` (raw
+day-by-day dump to check before trusting it). It prints warnings instead of guessing for duplicate
+labels, missing markers and unscannable PDFs.
 
 ---
 
@@ -486,8 +481,7 @@ and `file://` stays unconfigured, since it has no database to talk to.
 ```
 index.html  vite.config.js          # the home page (built by Vite into dist/)
 app.html    styles.css  sw.js  manifest.webmanifest  icon.svg  _headers
-js/    calc.js  store.js  sync.js  charts.js  ocr.js  magic.js  ui.js  panels.js  app.js  sample-data.js  manipal-calendar.js
-data/  muj-2026-27.json  muj-2026-27.days.txt        # scraper output
+js/    calc.js  store.js  sync.js  charts.js  ocr.js  magic.js  ui.js  panels.js  app.js  sample-data.js
 src/   main.jsx  App.jsx  data/attendance.js  lib/hooks.js  styles/index.css  components/*.jsx
 scripts/ sync-calendar.mjs  write-samples.mjs  copy-tracker.mjs  build-deploy.mjs
 worker/  worker.js  api.js                  # the sync API + security headers; wrangler.jsonc runs it locally
@@ -505,15 +499,15 @@ tests/  calc.test.mjs  home-data.test.mjs  sync.test.mjs  magic.test.mjs  worker
   **Rare UI**'s *Animated counter* / *Scroll Progress* (<https://www.rareui.com>). No component code
   was copied; both are credited here. Check their licences before shipping
   anything commercial.
-- Calendar data belongs to the college; the bundled file is MUJ's published 2026-27 PDF, included to
-  make the demo work out of the box.
+- Calendar data belongs to each college: students upload their own CSV, ICS, JSON or image. The
+demo uses a generic sample calendar that is not tied to one institute.
 - Known limits: nothing is cached on the device, so an interaction made while the database is
   unreachable survives reload only if the save eventually succeeds - the app says so loudly rather
   than pretending, and the alternative (a local cache) is exactly what this design avoids; export a
   JSON backup now and then, since it is also the way to move semesters; the hero's copy sits over the brightest part of the ribbon, so the veil that keeps it
   at ≥4.5:1 is also what makes the ribbon's middle dimmer than its glow either side - the shape is
   visible around the text, not through it; calendar-notice OCR expects reasonably straight photos;
-  the scraper understands Manipal-style month-grid PDFs and falls back to a
-  readable day dump for other layouts; charts are deliberately simple SVG; the home page's sample
+  the optional calendar script understands month-grid PDFs best and falls back to a readable day
+  dump for other layouts; charts are deliberately simple SVG; the home page's sample
   semester is illustrative data in `src/data/attendance.js`, not the tracker's own `localStorage`
   state, so the two never need to agree; there is no multi-device sync - export/import is the sync.

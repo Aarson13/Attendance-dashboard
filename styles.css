@@ -62,6 +62,7 @@ small { color: var(--muted); }
 code { font-family: var(--mono); font-size: .86em; background: var(--panel-2); padding: .1em .35em; border-radius: 5px; }
 hr { border: 0; border-top: 1px solid var(--line); margin: 1rem 0; }
 .muted { color: var(--muted); }
+.site-credit { text-align: center; color: var(--muted); font-size: 0.82rem; padding: 8px 12px 28px; }
 .nowrap { white-space: nowrap; }
 
 /* ---------- shell ---------- */

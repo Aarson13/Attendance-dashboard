@@ -292,20 +292,28 @@
               .join('')}
           </tbody></table>`
         : '';
-    const bundled = global.MANIPAL_CALENDAR;
-    const bundledCard = bundled
-      ? `<div class="card">
-          <div class="section-head">
-            <h3>Bundled: ${esc(bundled.title)}</h3>
-            <span class="spacer"></span>
-            <button class="primary" data-act="cal-bundled-import" type="button">Import this calendar</button>
-          </div>
-          <p class="muted">Scraped ${esc(bundled.source.fetchedAt)} from ${sourceUrlHtml(bundled.source.url)} by <code>scripts/sync-calendar.mjs</code>. Re-run that script when the college publishes a new PDF, then import again here.</p>
-          ${bundled.semesters && bundled.semesters.length > 1 ? `<label class="field">Semester to use<select id="bundledSemester">${bundled.semesters.map((s, i) => `<option value="${i}">${esc(s.name)} (${esc(s.start)} → ${esc(s.end)})</option>`).join('')}</select></label>` : ''}
-          <p class="muted">${bundled.entries.length} entries: ${bundled.entries.filter((e) => e.type === 'holiday').length} holidays, ${bundled.entries.filter((e) => e.type === 'exam').length} exam windows, ${bundled.entries.filter((e) => e.type === 'working-swap').length} swapped-timetable days.</p>
-          ${bundled.notes && bundled.notes.length ? `<details><summary class="muted">Scraper notes</summary><ul class="muted">${bundled.notes.map((n) => `<li>${esc(n)}</li>`).join('')}</ul></details>` : ''}
-        </div>`
-      : '';
+    const uploadCard = `<div class="card">
+      <div class="section-head">
+        <h2>Upload your college calendar</h2>
+        <span class="spacer"></span>
+        <span class="muted">Works with any college</span>
+      </div>
+      <p class="muted">Upload your college's academic calendar to add holidays, exam periods and swapped working days. You can use a CSV file, an .ics calendar file, a JSON snapshot, or a photo/screenshot below.</p>
+      <div class="row">
+        <label class="btn primary" style="cursor:pointer">Choose calendar file<input type="file" accept=".csv,.ics,.json,text/csv,text/calendar,application/json" data-act="cal-upload" hidden /></label>
+        <button data-act="cal-sample" type="button">Download CSV template</button>
+        <button data-act="cal-export" type="button">Export current calendar</button>
+      </div>
+      <details style="margin-top:10px">
+        <summary class="muted">What should the file contain?</summary>
+        <ul class="muted" style="margin:8px 0 0 18px; line-height:1.6">
+          <li><b>CSV</b> - columns <code>type,start,end,title,swap_day</code>. Types: holiday, exam, suspended, working-swap.</li>
+          <li><b>.ics</b> - export it from Google Calendar, Outlook or your college portal. Holidays and events become off days and exam periods.</li>
+          <li><b>JSON</b> - a calendar snapshot with an <code>entries</code> list. Full backup files go in Settings.</li>
+          <li><b>Photo or screenshot</b> - use the reader below, check the dates, then confirm.</li>
+        </ul>
+      </details>
+    </div>`;
 
     return `
       <div class="card">
@@ -329,7 +337,7 @@
         }
         ${teachingPreview}
       </div>
-      ${bundledCard}
+      ${uploadCard}
       <div class="card">
         <div class="section-head">
           <h2>Off days, exams and swapped days</h2>
@@ -355,7 +363,7 @@
                 </tr>`,
                       )
                       .join('')
-                  : '<tr><td colspan="7" class="empty">No entries yet. Import the bundled Manipal calendar above, or add one below.</td></tr>'
+                  : '<tr><td colspan="7" class="empty">No entries yet. Upload your college calendar above, or add one below.</td></tr>'
               }
             </tbody>
           </table>
@@ -383,21 +391,12 @@
           <button class="primary" data-act="cal-add" type="button">Add</button>
         </div>
       </div>
-      <div class="card">
-        <h3>Import / export calendar</h3>
-        <div class="row">
-          <label class="btn" style="cursor:pointer">Upload CSV<input type="file" accept=".csv,text/csv" data-act="cal-csv" hidden /></label>
-          <label class="btn" style="cursor:pointer">Upload .ics<input type="file" accept=".ics,text/calendar" data-act="cal-ics" hidden /></label>
-          <button data-act="cal-sample" type="button">Download sample CSV</button>
-          <button data-act="cal-export" type="button">Export calendar as CSV</button>
-        </div>
-        ${S.calWarnings && S.calWarnings.length ? `<div class="banner warn"><strong>Import notes</strong>${S.calWarnings.map((w) => `<div>${esc(w)}</div>`).join('')}</div>` : ''}
-      </div>
+      ${S.calWarnings && S.calWarnings.length ? `<div class="card"><div class="banner warn"><strong>Import notes</strong>${S.calWarnings.map((w) => `<div>${esc(w)}</div>`).join('')}</div></div>` : ''}
       ${S.calOcr && S.calOcr.phase === 'review' ? calendarOcrReview() : calendarOcrCard()}
       ${
         S.data.calendar.sources.length
-          ? `<div class="card"><h3>Sources</h3><ul class="muted">${S.data.calendar.sources
-              .map((s) => `<li>${esc(s.title)} - ${sourceUrlHtml(s.url)} (fetched ${esc(s.fetchedAt || 'n/a')})</li>`)
+          ? `<div class="card"><h3>Calendar sources</h3><ul class="muted">${S.data.calendar.sources
+              .map((s) => `<li>${esc(s.title)}${s.url ? ` - ${sourceUrlHtml(s.url)}` : ''}${s.kind ? ` (${esc(s.kind)})` : ''}${s.fetchedAt ? ` · added ${esc(s.fetchedAt)}` : ''}</li>`)
               .join('')}</ul></div>`
           : ''
       }`;
@@ -408,10 +407,10 @@
     const o = S.calOcr || {};
     const busy = o.phase === 'running';
     return `<div class="card">
-      <h3>Read a calendar notice from an image (OCR)</h3>
-      <p class="muted">The primary source is the scraped PDF above; this is for circulars, notice-board photos and WhatsApp screenshots of holiday lists. Runs in your browser.</p>
+      <h3>Upload a photo or screenshot of your college calendar</h3>
+      <p class="muted">Use this for a notice, a photo of the notice board, a WhatsApp screenshot, or a calendar page you cannot export. Runs in your browser - nothing is uploaded.</p>
       <div class="dropzone" id="calOcrDrop">
-        <strong>Drop the notice image here</strong>
+        <strong>Drop your college calendar image here</strong>
         <div class="row" style="justify-content:center;margin-top:8px">
           <label class="btn" style="cursor:pointer">Choose a file<input type="file" accept="image/*" data-act="cal-ocr-file" hidden /></label>
           <label class="btn" style="cursor:pointer">Take a photo<input type="file" accept="image/*" capture="environment" data-act="cal-ocr-file" hidden /></label>
@@ -546,18 +545,16 @@
           <ol class="muted" style="padding-left:18px">
             <li><b>Subjects</b> - add each subject with credits, and if you are joining mid-semester enter the attendance you already have (attended / held) under <b>Existing attendance</b>.</li>
             <li><b>Timetable</b> - click cells to fill the week, or import CSV / run OCR on a screenshot. Mark a lab; it spans two periods but counts once.</li>
-            <li><b>Calendar</b> - import the scraped Manipal calendar (or CSV/ICS/OCR) so holidays, exams and swapped days are skipped automatically. Set your semester dates.</li>
+            <li><b>Calendar</b> - upload your college calendar (CSV, ICS, JSON or a photo/screenshot) so holidays, exams and swapped days are skipped automatically. Set your semester dates.</li>
             <li><b>Today</b> - tap Present / Absent / Leave / Cancelled per class. Cancelled and off days vanish from every count.</li>
             <li><b>Dashboard</b> - watch the safety buffer, the 75% marker and the heatmap; use <b>Tools</b> for what-ifs and "can I skip tomorrow?".</li>
             <li><b>Export</b> a JSON backup now and then - handy for moving semesters or for a manual restore.</li>
           </ol>
         </div>
         <div class="card">
-          <h2>Keeping the calendar fresh</h2>
-          <p class="muted">The calendar is scraped, not typed. In a terminal at the project root:</p>
-          <pre style="overflow:auto;background:var(--panel-2);padding:10px;border-radius:8px"><code>npm install
-npm run sync:calendar -- --url "&lt;calendar-pdf-url&gt;" --label muj-2026-27 --emit-js js/manipal-calendar.js</code></pre>
-          <p class="muted">Then reload this page and press “Import this calendar” in the Calendar tab. MIT Manipal's latest public PDF is 2025-26 (<a href="https://www.manipal.edu/mit/mit-experience/academic-calendar.html" target="_blank" rel="noopener noreferrer">calendar page</a>); the bundled snapshot is MUJ's official 2026-27.</p>
+          <h2>Your college calendar</h2>
+          <p class="muted">Every college has different holidays and exam dates, so nothing is preloaded. Open <b>Calendar</b> and upload a CSV, .ics or JSON file from your college portal. You can also upload a photo or screenshot of a notice and check the dates before adding them.</p>
+          <p class="muted">CSV columns: <code>type,start,end,title,swap_day</code>. Types: <code>holiday</code>, <code>exam</code>, <code>suspended</code> and <code>working-swap</code>.</p>
         </div>
       </div>`;
   }
@@ -826,30 +823,70 @@ npm run sync:calendar -- --url "&lt;calendar-pdf-url&gt;" --label muj-2026-27 --
       U().save();
       A.App.render();
     },
-    'cal-bundled-import': () => {
+    'cal-upload': (el) => {
+      const file = el.files && el.files[0];
+      if (!file) return;
       const S = U().S;
-      const bundled = global.MANIPAL_CALENDAR;
-      if (!bundled) return;
-      const sel = document.getElementById('bundledSemester');
-      const conv = Store.snapshotToCalendar(bundled);
-      const chosen = bundled.semesters && bundled.semesters.length > 1 && sel ? bundled.semesters[Number(sel.value) || 0] : conv.semester;
-      // avoid duplicates: same type + dates + title already present
-      const existingIds = new Set(S.data.calendar.entries.map((e) => `${e.type}|${e.start}|${e.end}|${e.title}`));
-      let added = 0;
-      for (const entry of conv.entries) {
-        if (existingIds.has(`${entry.type}|${entry.start}|${entry.end}|${entry.title}`)) continue;
-        S.data.calendar.entries.push(entry);
-        added++;
+      const name = file.name || 'college-calendar';
+      const lower = name.toLowerCase();
+      const isJson = lower.endsWith('.json') || file.type === 'application/json';
+      const isIcs = lower.endsWith('.ics') || file.type === 'text/calendar';
+      const isCsv = lower.endsWith('.csv') || lower.endsWith('.txt') || file.type === 'text/csv';
+      el.value = '';
+      if (!isJson && !isIcs && !isCsv) {
+        U().toast('Choose a CSV, .ics or JSON calendar file. For a photo or screenshot, use the image reader below.', 'warn', 8000);
+        return;
       }
-      if (!S.data.calendar.sources.some((s) => s.url === conv.source.url)) S.data.calendar.sources.push(conv.source);
-      if (chosen && (!S.data.settings.semester.start || !S.data.settings.semester.end)) {
-        S.data.settings.semester = { name: chosen.name, start: chosen.start, end: chosen.end };
-      } else if (chosen) {
-        S.data.settings.semester = { name: S.data.settings.semester.name || chosen.name, start: S.data.settings.semester.start, end: S.data.settings.semester.end };
-      }
-      U().save();
-      A.App.render();
-      U().toast(`Imported ${added} calendar entries from the scraped Manipal calendar.`, 'ok', 7000);
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const text = String(reader.result || '');
+          const year = Number((S.data.settings.semester.start || U().todayISO()).slice(0, 4));
+          const base = name.replace(/\.[^.]+$/, '');
+          const source = { id: Store.uid('src'), title: base || 'Uploaded college calendar', url: '', fetchedAt: U().todayISO(), kind: isJson ? 'json' : isIcs ? 'ics' : 'csv' };
+          let entries = [];
+          let warnings = [];
+          let semester = null;
+          if (isJson) {
+            const parsed = Store.importJSON(text);
+            if (parsed.kind !== 'calendar') throw new Error('This is a full attendance backup. Restore it in Settings -> Import backup.');
+            const snap = parsed.snapshot;
+            entries = snap.entries;
+            warnings = snap.notes || [];
+            semester = snap.semester;
+            if (snap.source && snap.source.title) source.title = snap.source.title;
+          } else if (isIcs) {
+            const res = Store.calendarFromICS(text, year);
+            entries = res.entries;
+            warnings = res.warnings;
+          } else {
+            const res = Store.calendarFromCSV(text, year);
+            entries = res.entries;
+            warnings = res.warnings;
+          }
+          const existing = new Set(S.data.calendar.entries.map((e) => `${e.type}|${e.start}|${e.end}|${e.title}`));
+          let added = 0;
+          for (const entry of entries) {
+            const key = `${entry.type}|${entry.start}|${entry.end}|${entry.title}`;
+            if (existing.has(key)) continue;
+            entry.sourceId = source.id;
+            S.data.calendar.entries.push(entry);
+            existing.add(key);
+            added++;
+          }
+          if (added && !S.data.calendar.sources.some((s) => s.id === source.id)) S.data.calendar.sources.push(source);
+          if (semester && (!S.data.settings.semester.start || !S.data.settings.semester.end)) {
+            S.data.settings.semester = { name: S.data.settings.semester.name || semester.name || '', start: semester.start || '', end: semester.end || '' };
+          }
+          S.calWarnings = warnings;
+          U().save('Upload college calendar');
+          A.App.render();
+          U().toast(added ? `Added ${added} calendar entr${added === 1 ? 'y' : 'ies'} from ${esc(name)}.` : `No new entries added from ${esc(name)} - they may already be in your calendar.`, added ? 'ok' : 'warn', 7000);
+        } catch (err) {
+          U().toast(`Could not read that calendar file: ${esc(err.message || 'unknown error')}`, 'bad', 9000);
+        }
+      };
+      reader.readAsText(file);
     },
     'cal-add': () => {
       const S = U().S;
@@ -1049,7 +1086,7 @@ npm run sync:calendar -- --url "&lt;calendar-pdf-url&gt;" --label muj-2026-27 --
       }
       U().openModal(
         'Load the sample semester?',
-        `<p>This replaces your current data with a demo of 7 subjects, a Mon–Sat timetable, two labs, the scraper's Manipal calendar (holidays, MTE/ETE windows, two swapped "Friday timetable" days) and about two and a half months of marked attendance.</p>
+        `<p>This replaces your current data with a demo of 7 subjects, a Mon–Sat timetable, two labs, a sample college calendar (holidays, exam windows, swapped days) and about two and a half months of marked attendance.</p>
          <div class="row"><button class="primary" data-act="load-sample-confirm" type="button">Load the sample</button><button data-act="modal-close" type="button">Cancel</button></div>`,
       );
     },

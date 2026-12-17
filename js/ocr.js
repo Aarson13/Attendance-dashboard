@@ -318,7 +318,7 @@
       if (!text) continue;
 
       // "15 August 2026" / "15 Aug - 20 Aug 2026" / "August 15-20, 2026"
-      let m = line.match(/(\d{1,2})\s*(?:st|nd|rd|th)?\s*[-–-to]{1,3}\s*(\d{1,2})\s*(?:st|nd|rd|th)?\s+([A-Za-z]{3,9})\.?\s*(\d{2,4})?/);
+      let m = line.match(/(\d{1,2})\s*(?:st|nd|rd|th)?\s*(?:-|–|to){1,3}\s*(\d{1,2})\s*(?:st|nd|rd|th)?\s+([A-Za-z]{3,9})\.?\s*(\d{2,4})?/);
       if (m) {
         const mo = monthIndex(m[3]);
         if (mo) {
@@ -327,7 +327,7 @@
           continue;
         }
       }
-      m = line.match(/(\d{1,2})\s+([A-Za-z]{3,9})\.?\s*(?:[-–-to]{1,3})\s*(\d{1,2})\s+([A-Za-z]{3,9})\.?\s*(\d{2,4})?/);
+      m = line.match(/(\d{1,2})\s+([A-Za-z]{3,9})\.?\s*(?:(?:-|–|to){1,3})\s*(\d{1,2})\s+([A-Za-z]{3,9})\.?\s*(\d{2,4})?/);
       if (m) {
         const mo1 = monthIndex(m[2]);
         const mo2 = monthIndex(m[4]);
@@ -338,7 +338,7 @@
           continue;
         }
       }
-      m = line.match(/([A-Za-z]{3,9})\.?\s+(\d{1,2})\s*(?:[-–-to]{1,3})\s*(\d{1,2})[,\s]*(\d{2,4})?/);
+      m = line.match(/([A-Za-z]{3,9})\.?\s+(\d{1,2})\s*(?:(?:-|–|to){1,3})\s*(\d{1,2})[,\s]*(\d{2,4})?/);
       if (m) {
         const mo = monthIndex(m[1]);
         if (mo) {

@@ -1,7 +1,7 @@
 {
   "app": "attendance-dashboard",
   "version": 1,
-  "exportedAt": "2026-10-14T09:38:53.308Z",
+  "exportedAt": "2026-12-17T07:06:56.761Z",
   "data": {
     "app": "attendance-dashboard",
     "version": 1,
@@ -65,7 +65,7 @@
     },
     "subjects": [
       {
-        "id": "sub_g7u31813v20",
+        "id": "sub_4coerk9uzcl",
         "name": "Data Structures and Algorithms",
         "code": "CS2001",
         "credits": 4,
@@ -79,7 +79,7 @@
         }
       },
       {
-        "id": "sub_5pxgr843v20",
+        "id": "sub_a2ezalkuzcl",
         "name": "Discrete Mathematics",
         "code": "MA2002",
         "credits": 3,
@@ -93,7 +93,7 @@
         }
       },
       {
-        "id": "sub_jpg4zm73v20",
+        "id": "sub_2heqck4uzcl",
         "name": "Digital Design",
         "code": "EC2003",
         "credits": 3,
@@ -107,7 +107,7 @@
         }
       },
       {
-        "id": "sub_l41p0si3v20",
+        "id": "sub_wr1rzysuzcl",
         "name": "Object Oriented Programming",
         "code": "CS2004",
         "credits": 3,
@@ -121,7 +121,7 @@
         }
       },
       {
-        "id": "sub_j9ik8v83v20",
+        "id": "sub_hawx8esuzcl",
         "name": "Database Systems",
         "code": "CS2005",
         "credits": 4,
@@ -135,7 +135,7 @@
         }
       },
       {
-        "id": "sub_3l7fvcl3v20",
+        "id": "sub_7ht74cduzcl",
         "name": "DSA Lab",
         "code": "CS2001L",
         "credits": 1,
@@ -149,7 +149,7 @@
         }
       },
       {
-        "id": "sub_znwtexy3v20",
+        "id": "sub_a08jrymuzcl",
         "name": "DBMS Lab",
         "code": "CS2005L",
         "credits": 1,
@@ -166,101 +166,101 @@
     "timetable": {
       "1": {
         "p1": {
-          "subjectId": "sub_g7u31813v20",
+          "subjectId": "sub_4coerk9uzcl",
           "lab": false
         },
         "p2": {
-          "subjectId": "sub_5pxgr843v20",
+          "subjectId": "sub_a2ezalkuzcl",
           "lab": false
         },
         "p3": {
-          "subjectId": "sub_j9ik8v83v20",
+          "subjectId": "sub_hawx8esuzcl",
           "lab": false
         },
         "p4": {
-          "subjectId": "sub_l41p0si3v20",
+          "subjectId": "sub_wr1rzysuzcl",
           "lab": false
         }
       },
       "2": {
         "p1": {
-          "subjectId": "sub_g7u31813v20",
+          "subjectId": "sub_4coerk9uzcl",
           "lab": false
         },
         "p2": {
-          "subjectId": "sub_jpg4zm73v20",
+          "subjectId": "sub_2heqck4uzcl",
           "lab": false
         },
         "p3": {
-          "subjectId": "sub_j9ik8v83v20",
+          "subjectId": "sub_hawx8esuzcl",
           "lab": false
         },
         "p5": {
-          "subjectId": "sub_3l7fvcl3v20",
+          "subjectId": "sub_7ht74cduzcl",
           "lab": true
         }
       },
       "3": {
         "p1": {
-          "subjectId": "sub_5pxgr843v20",
+          "subjectId": "sub_a2ezalkuzcl",
           "lab": false
         },
         "p2": {
-          "subjectId": "sub_g7u31813v20",
+          "subjectId": "sub_4coerk9uzcl",
           "lab": false
         },
         "p4": {
-          "subjectId": "sub_l41p0si3v20",
+          "subjectId": "sub_wr1rzysuzcl",
           "lab": false
         },
         "p5": {
-          "subjectId": "sub_znwtexy3v20",
+          "subjectId": "sub_a08jrymuzcl",
           "lab": true
         }
       },
       "4": {
         "p1": {
-          "subjectId": "sub_jpg4zm73v20",
+          "subjectId": "sub_2heqck4uzcl",
           "lab": false
         },
         "p2": {
-          "subjectId": "sub_j9ik8v83v20",
+          "subjectId": "sub_hawx8esuzcl",
           "lab": false
         },
         "p3": {
-          "subjectId": "sub_5pxgr843v20",
+          "subjectId": "sub_a2ezalkuzcl",
           "lab": false
         },
         "p4": {
-          "subjectId": "sub_l41p0si3v20",
+          "subjectId": "sub_wr1rzysuzcl",
           "lab": false
         }
       },
       "5": {
         "p1": {
-          "subjectId": "sub_g7u31813v20",
+          "subjectId": "sub_4coerk9uzcl",
           "lab": false
         },
         "p2": {
-          "subjectId": "sub_jpg4zm73v20",
+          "subjectId": "sub_2heqck4uzcl",
           "lab": false
         },
         "p4": {
-          "subjectId": "sub_j9ik8v83v20",
+          "subjectId": "sub_hawx8esuzcl",
           "lab": false
         },
         "p5": {
-          "subjectId": "sub_3l7fvcl3v20",
+          "subjectId": "sub_7ht74cduzcl",
           "lab": true
         }
       },
       "6": {
         "p2": {
-          "subjectId": "sub_5pxgr843v20",
+          "subjectId": "sub_a2ezalkuzcl",
           "lab": false
         },
         "p3": {
-          "subjectId": "sub_jpg4zm73v20",
+          "subjectId": "sub_2heqck4uzcl",
           "lab": false
         }
       }
@@ -268,165 +268,165 @@
     "calendar": {
       "sources": [
         {
-          "id": "src_awnfp9s3v20",
-          "title": "Manipal University Jaipur - Academic Calendar 2026-27",
-          "url": "https://jaipur.manipal.edu/img/pdf/academicrules/AC-calender-2026-27.pdf",
-          "fetchedAt": "2026-10-12",
-          "kind": "pdf"
+          "id": "src_n7d4agsuzcl",
+          "title": "Sample college calendar",
+          "url": "",
+          "fetchedAt": "2026-07-23",
+          "kind": "sample"
         }
       ],
       "entries": [
         {
-          "id": "cal_u7t6f513v20",
+          "id": "cal_rcjded1uzcl",
           "type": "holiday",
           "start": "2026-08-15",
           "end": "2026-08-15",
           "title": "Independence Day",
           "swapDay": null,
-          "sourceId": "src_awnfp9s3v20"
+          "sourceId": "src_n7d4agsuzcl"
         },
         {
-          "id": "cal_l6j00p53v20",
+          "id": "cal_ykv2kdwuzcl",
           "type": "holiday",
           "start": "2026-08-28",
           "end": "2026-08-28",
           "title": "Raksha Bandhan",
           "swapDay": null,
-          "sourceId": "src_awnfp9s3v20"
+          "sourceId": "src_n7d4agsuzcl"
         },
         {
-          "id": "cal_mi8bb9k3v20",
+          "id": "cal_adx39lxuzcl",
           "type": "holiday",
           "start": "2026-09-04",
           "end": "2026-09-04",
           "title": "Janmashtami",
           "swapDay": null,
-          "sourceId": "src_awnfp9s3v20"
+          "sourceId": "src_n7d4agsuzcl"
         },
         {
-          "id": "cal_ggxvrs53v20",
+          "id": "cal_78za6zsuzcl",
           "type": "working-swap",
           "start": "2026-09-10",
           "end": "2026-09-10",
-          "title": "Friday timetable (swapped day)",
+          "title": "Swapped timetable day",
           "swapDay": 6,
-          "sourceId": "src_awnfp9s3v20"
+          "sourceId": "src_n7d4agsuzcl"
         },
         {
-          "id": "cal_tk3wfy43v20",
+          "id": "cal_pte42v0uzcl",
           "type": "exam",
           "start": "2026-09-18",
           "end": "2026-09-25",
-          "title": "Mid-term exams (MTE)",
+          "title": "Mid-semester exams",
           "swapDay": null,
-          "sourceId": "src_awnfp9s3v20"
+          "sourceId": "src_n7d4agsuzcl"
         },
         {
-          "id": "cal_8ano2uw3v20",
+          "id": "cal_rnf4hftuzcl",
           "type": "holiday",
           "start": "2026-10-02",
           "end": "2026-10-02",
           "title": "Gandhi Jayanti",
           "swapDay": null,
-          "sourceId": "src_awnfp9s3v20"
+          "sourceId": "src_n7d4agsuzcl"
         },
         {
-          "id": "cal_ifxgd9q3v20",
+          "id": "cal_bwurwenuzcl",
           "type": "working-swap",
           "start": "2026-10-14",
           "end": "2026-10-14",
-          "title": "Friday timetable (swapped day)",
+          "title": "Swapped timetable day",
           "swapDay": 6,
-          "sourceId": "src_awnfp9s3v20"
+          "sourceId": "src_n7d4agsuzcl"
         },
         {
-          "id": "cal_w6vju2n3v20",
+          "id": "cal_8s6ewi2uzcl",
           "type": "holiday",
           "start": "2026-10-20",
           "end": "2026-10-20",
           "title": "Dussehra",
           "swapDay": null,
-          "sourceId": "src_awnfp9s3v20"
+          "sourceId": "src_n7d4agsuzcl"
         },
         {
-          "id": "cal_s6y24253v20",
+          "id": "cal_79lj96yuzcl",
           "type": "holiday",
           "start": "2026-11-08",
           "end": "2026-11-08",
           "title": "Diwali",
           "swapDay": null,
-          "sourceId": "src_awnfp9s3v20"
+          "sourceId": "src_n7d4agsuzcl"
         },
         {
-          "id": "cal_jjeipq43v20",
+          "id": "cal_humxnfhuzcl",
           "type": "holiday",
           "start": "2026-11-09",
           "end": "2026-11-09",
           "title": "Govardhan Puja",
           "swapDay": null,
-          "sourceId": "src_awnfp9s3v20"
+          "sourceId": "src_n7d4agsuzcl"
         },
         {
-          "id": "cal_g2i8noh3v20",
+          "id": "cal_xcrfww3uzcl",
           "type": "holiday",
           "start": "2026-11-11",
           "end": "2026-11-11",
           "title": "Bhai Dooj",
           "swapDay": null,
-          "sourceId": "src_awnfp9s3v20"
+          "sourceId": "src_n7d4agsuzcl"
         },
         {
-          "id": "cal_70ju49a3v20",
+          "id": "cal_b4keaikuzcl",
           "type": "exam",
           "start": "2026-11-18",
           "end": "2026-12-02",
-          "title": "End-term exams (ETE)",
+          "title": "End-semester exams",
           "swapDay": null,
-          "sourceId": "src_awnfp9s3v20"
+          "sourceId": "src_n7d4agsuzcl"
         },
         {
-          "id": "cal_n0ea2dg3v20",
+          "id": "cal_87divm1uzcl",
           "type": "holiday",
           "start": "2026-12-25",
           "end": "2026-12-25",
           "title": "Christmas",
           "swapDay": null,
-          "sourceId": "src_awnfp9s3v20"
+          "sourceId": "src_n7d4agsuzcl"
         },
         {
-          "id": "cal_k3xstp33v20",
+          "id": "cal_4eok8ecuzcl",
           "type": "holiday",
           "start": "2027-01-14",
           "end": "2027-01-14",
           "title": "Makar Sankranti",
           "swapDay": null,
-          "sourceId": "src_awnfp9s3v20"
+          "sourceId": "src_n7d4agsuzcl"
         },
         {
-          "id": "cal_i1opllv3v20",
+          "id": "cal_aum0g67uzcl",
           "type": "holiday",
           "start": "2027-01-26",
           "end": "2027-01-26",
           "title": "Republic Day",
           "swapDay": null,
-          "sourceId": "src_awnfp9s3v20"
+          "sourceId": "src_n7d4agsuzcl"
         },
         {
-          "id": "cal_xao1wkx3v20",
+          "id": "cal_x00wwxouzcl",
           "type": "holiday",
           "start": "2027-03-22",
           "end": "2027-03-22",
           "title": "Holi",
           "swapDay": null,
-          "sourceId": "src_awnfp9s3v20"
+          "sourceId": "src_n7d4agsuzcl"
         }
       ]
     },
     "records": [
       {
-        "id": "rec_sfql9hy3v22",
+        "id": "rec_66kg7cfuzcn",
         "date": "2026-07-23",
-        "subjectId": "sub_jpg4zm73v20",
+        "subjectId": "sub_2heqck4uzcl",
         "slotKey": "4:p1",
         "kind": "lecture",
         "status": "present",
@@ -434,9 +434,9 @@
         "at": "2026-07-23T09:30:00.000Z"
       },
       {
-        "id": "rec_ubv0kvr3v22",
+        "id": "rec_kca1l8zuzcn",
         "date": "2026-07-23",
-        "subjectId": "sub_j9ik8v83v20",
+        "subjectId": "sub_hawx8esuzcl",
         "slotKey": "4:p2",
         "kind": "lecture",
         "status": "present",
@@ -444,9 +444,9 @@
         "at": "2026-07-23T09:30:00.000Z"
       },
       {
-        "id": "rec_m8ujxca3v22",
+        "id": "rec_2wu9dw3uzcn",
         "date": "2026-07-23",
-        "subjectId": "sub_5pxgr843v20",
+        "subjectId": "sub_a2ezalkuzcl",
         "slotKey": "4:p3",
         "kind": "lecture",
         "status": "absent",
@@ -454,9 +454,9 @@
         "at": "2026-07-23T09:30:00.000Z"
       },
       {
-        "id": "rec_7rg3kp13v22",
+        "id": "rec_u0mknaauzcn",
         "date": "2026-07-23",
-        "subjectId": "sub_l41p0si3v20",
+        "subjectId": "sub_wr1rzysuzcl",
         "slotKey": "4:p4",
         "kind": "lecture",
         "status": "present",
@@ -464,9 +464,9 @@
         "at": "2026-07-23T09:30:00.000Z"
       },
       {
-        "id": "rec_hd5vdsi3v22",
+        "id": "rec_79p54dbuzcn",
         "date": "2026-07-24",
-        "subjectId": "sub_g7u31813v20",
+        "subjectId": "sub_4coerk9uzcl",
         "slotKey": "5:p1",
         "kind": "lecture",
         "status": "present",
@@ -474,9 +474,9 @@
         "at": "2026-07-24T09:30:00.000Z"
       },
       {
-        "id": "rec_1c1yao03v22",
+        "id": "rec_3jzzwfeuzcn",
         "date": "2026-07-24",
-        "subjectId": "sub_jpg4zm73v20",
+        "subjectId": "sub_2heqck4uzcl",
         "slotKey": "5:p2",
         "kind": "lecture",
         "status": "present",
@@ -484,9 +484,9 @@
         "at": "2026-07-24T09:30:00.000Z"
       },
       {
-        "id": "rec_cjx2ez33v22",
+        "id": "rec_szczw0guzcn",
         "date": "2026-07-24",
-        "subjectId": "sub_j9ik8v83v20",
+        "subjectId": "sub_hawx8esuzcl",
         "slotKey": "5:p4",
         "kind": "lecture",
         "status": "present",
@@ -494,9 +494,9 @@
         "at": "2026-07-24T09:30:00.000Z"
       },
       {
-        "id": "rec_5xdtekb3v22",
+        "id": "rec_67c1un0uzcn",
         "date": "2026-07-24",
-        "subjectId": "sub_3l7fvcl3v20",
+        "subjectId": "sub_7ht74cduzcl",
         "slotKey": "5:p5",
         "kind": "lab",
         "status": "present",
@@ -504,9 +504,9 @@
         "at": "2026-07-24T09:30:00.000Z"
       },
       {
-        "id": "rec_2uc82n33v22",
+        "id": "rec_rgw3beiuzcn",
         "date": "2026-07-25",
-        "subjectId": "sub_5pxgr843v20",
+        "subjectId": "sub_a2ezalkuzcl",
         "slotKey": "6:p2",
         "kind": "lecture",
         "status": "present",
@@ -514,9 +514,9 @@
         "at": "2026-07-25T09:30:00.000Z"
       },
       {
-        "id": "rec_7go24ms3v22",
+        "id": "rec_xgc6m8nuzcn",
         "date": "2026-07-25",
-        "subjectId": "sub_jpg4zm73v20",
+        "subjectId": "sub_2heqck4uzcl",
         "slotKey": "6:p3",
         "kind": "lecture",
         "status": "present",
@@ -524,9 +524,9 @@
         "at": "2026-07-25T09:30:00.000Z"
       },
       {
-        "id": "rec_aiygm7l3v22",
+        "id": "rec_aeyxzf4uzcn",
         "date": "2026-07-27",
-        "subjectId": "sub_g7u31813v20",
+        "subjectId": "sub_4coerk9uzcl",
         "slotKey": "1:p1",
         "kind": "lecture",
         "status": "present",
@@ -534,9 +534,9 @@
         "at": "2026-07-27T09:30:00.000Z"
       },
       {
-        "id": "rec_tzbdlm83v22",
+        "id": "rec_y10hay1uzcn",
         "date": "2026-07-27",
-        "subjectId": "sub_5pxgr843v20",
+        "subjectId": "sub_a2ezalkuzcl",
         "slotKey": "1:p2",
         "kind": "lecture",
         "status": "present",
@@ -544,9 +544,9 @@
         "at": "2026-07-27T09:30:00.000Z"
       },
       {
-        "id": "rec_9or9k5c3v22",
+        "id": "rec_ecgzwyduzcn",
         "date": "2026-07-27",
-        "subjectId": "sub_j9ik8v83v20",
+        "subjectId": "sub_hawx8esuzcl",
         "slotKey": "1:p3",
         "kind": "lecture",
         "status": "present",
@@ -554,9 +554,9 @@
         "at": "2026-07-27T09:30:00.000Z"
       },
       {
-        "id": "rec_rx06wvb3v22",
+        "id": "rec_m29xtoouzcn",
         "date": "2026-07-27",
-        "subjectId": "sub_l41p0si3v20",
+        "subjectId": "sub_wr1rzysuzcl",
         "slotKey": "1:p4",
         "kind": "lecture",
         "status": "present",
@@ -564,9 +564,9 @@
         "at": "2026-07-27T09:30:00.000Z"
       },
       {
-        "id": "rec_aq6p9de3v22",
+        "id": "rec_n1j37u2uzcn",
         "date": "2026-07-28",
-        "subjectId": "sub_g7u31813v20",
+        "subjectId": "sub_4coerk9uzcl",
         "slotKey": "2:p1",
         "kind": "lecture",
         "status": "present",
@@ -574,9 +574,9 @@
         "at": "2026-07-28T09:30:00.000Z"
       },
       {
-        "id": "rec_5pzm86s3v22",
+        "id": "rec_5zt1gu2uzcn",
         "date": "2026-07-28",
-        "subjectId": "sub_jpg4zm73v20",
+        "subjectId": "sub_2heqck4uzcl",
         "slotKey": "2:p2",
         "kind": "lecture",
         "status": "present",
@@ -584,9 +584,9 @@
         "at": "2026-07-28T09:30:00.000Z"
       },
       {
-        "id": "rec_lm81qz53v22",
+        "id": "rec_o28c0skuzcn",
         "date": "2026-07-28",
-        "subjectId": "sub_j9ik8v83v20",
+        "subjectId": "sub_hawx8esuzcl",
         "slotKey": "2:p3",
         "kind": "lecture",
         "status": "absent",
@@ -594,9 +594,9 @@
         "at": "2026-07-28T09:30:00.000Z"
       },
       {
-        "id": "rec_3kfinv23v22",
+        "id": "rec_c1dmg3ouzcn",
         "date": "2026-07-28",
-        "subjectId": "sub_3l7fvcl3v20",
+        "subjectId": "sub_7ht74cduzcl",
         "slotKey": "2:p5",
         "kind": "lab",
         "status": "present",
@@ -604,9 +604,9 @@
         "at": "2026-07-28T09:30:00.000Z"
       },
       {
-        "id": "rec_s7su2xr3v22",
+        "id": "rec_ne3x04uuzcn",
         "date": "2026-07-29",
-        "subjectId": "sub_5pxgr843v20",
+        "subjectId": "sub_a2ezalkuzcl",
         "slotKey": "3:p1",
         "kind": "lecture",
         "status": "present",
@@ -614,9 +614,9 @@
         "at": "2026-07-29T09:30:00.000Z"
       },
       {
-        "id": "rec_tg9ptry3v22",
+        "id": "rec_1ue0n4guzcn",
         "date": "2026-07-29",
-        "subjectId": "sub_g7u31813v20",
+        "subjectId": "sub_4coerk9uzcl",
         "slotKey": "3:p2",
         "kind": "lecture",
         "status": "present",
@@ -624,9 +624,9 @@
         "at": "2026-07-29T09:30:00.000Z"
       },
       {
-        "id": "rec_p9qebdp3v22",
+        "id": "rec_pc6wsuouzcn",
         "date": "2026-07-29",
-        "subjectId": "sub_l41p0si3v20",
+        "subjectId": "sub_wr1rzysuzcl",
         "slotKey": "3:p4",
         "kind": "lecture",
         "status": "present",
@@ -634,9 +634,9 @@
         "at": "2026-07-29T09:30:00.000Z"
       },
       {
-        "id": "rec_cp4cmpg3v22",
+        "id": "rec_8zyx27kuzcn",
         "date": "2026-07-29",
-        "subjectId": "sub_znwtexy3v20",
+        "subjectId": "sub_a08jrymuzcl",
         "slotKey": "3:p5",
         "kind": "lab",
         "status": "cancelled",
@@ -644,9 +644,9 @@
         "at": "2026-07-29T09:30:00.000Z"
       },
       {
-        "id": "rec_2aw4czu3v22",
+        "id": "rec_jg4xt7yuzcn",
         "date": "2026-07-30",
-        "subjectId": "sub_jpg4zm73v20",
+        "subjectId": "sub_2heqck4uzcl",
         "slotKey": "4:p1",
         "kind": "lecture",
         "status": "present",
@@ -654,9 +654,9 @@
         "at": "2026-07-30T09:30:00.000Z"
       },
       {
-        "id": "rec_bjav9zj3v22",
+        "id": "rec_86zppl4uzcn",
         "date": "2026-07-30",
-        "subjectId": "sub_j9ik8v83v20",
+        "subjectId": "sub_hawx8esuzcl",
         "slotKey": "4:p2",
         "kind": "lecture",
         "status": "present",
@@ -664,9 +664,9 @@
         "at": "2026-07-30T09:30:00.000Z"
       },
       {
-        "id": "rec_u3kxtg33v22",
+        "id": "rec_xb6gjp4uzcn",
         "date": "2026-07-30",
-        "subjectId": "sub_5pxgr843v20",
+        "subjectId": "sub_a2ezalkuzcl",
         "slotKey": "4:p3",
         "kind": "lecture",
         "status": "absent",
@@ -674,9 +674,9 @@
         "at": "2026-07-30T09:30:00.000Z"
       },
       {
-        "id": "rec_3ieywp23v22",
+        "id": "rec_tjy0svwuzcn",
         "date": "2026-07-30",
-        "subjectId": "sub_l41p0si3v20",
+        "subjectId": "sub_wr1rzysuzcl",
         "slotKey": "4:p4",
         "kind": "lecture",
         "status": "present",
@@ -684,9 +684,9 @@
         "at": "2026-07-30T09:30:00.000Z"
       },
       {
-        "id": "rec_1slve1y3v22",
+        "id": "rec_3u8m3iouzcn",
         "date": "2026-07-31",
-        "subjectId": "sub_g7u31813v20",
+        "subjectId": "sub_4coerk9uzcl",
         "slotKey": "5:p1",
         "kind": "lecture",
         "status": "present",
@@ -694,9 +694,9 @@
         "at": "2026-07-31T09:30:00.000Z"
       },
       {
-        "id": "rec_azrjkkm3v22",
+        "id": "rec_fh04493uzcn",
         "date": "2026-07-31",
-        "subjectId": "sub_jpg4zm73v20",
+        "subjectId": "sub_2heqck4uzcl",
         "slotKey": "5:p2",
         "kind": "lecture",
         "status": "absent",
@@ -704,9 +704,9 @@
         "at": "2026-07-31T09:30:00.000Z"
       },
       {
-        "id": "rec_ngblqxn3v22",
+        "id": "rec_dfhicxjuzcn",
         "date": "2026-07-31",
-        "subjectId": "sub_j9ik8v83v20",
+        "subjectId": "sub_hawx8esuzcl",
         "slotKey": "5:p4",
         "kind": "lecture",
         "status": "present",
@@ -714,9 +714,9 @@
         "at": "2026-07-31T09:30:00.000Z"
       },
       {
-        "id": "rec_388liai3v22",
+        "id": "rec_9v75wbruzcn",
         "date": "2026-07-31",
-        "subjectId": "sub_3l7fvcl3v20",
+        "subjectId": "sub_7ht74cduzcl",
         "slotKey": "5:p5",
         "kind": "lab",
         "status": "present",
@@ -724,9 +724,9 @@
         "at": "2026-07-31T09:30:00.000Z"
       },
       {
-        "id": "rec_4uzvb803v22",
+        "id": "rec_2ronbiguzcn",
         "date": "2026-08-01",
-        "subjectId": "sub_5pxgr843v20",
+        "subjectId": "sub_a2ezalkuzcl",
         "slotKey": "6:p2",
         "kind": "lecture",
         "status": "present",
@@ -734,9 +734,9 @@
         "at": "2026-08-01T09:30:00.000Z"
       },
       {
-        "id": "rec_wt2ls2l3v22",
+        "id": "rec_1vk20p9uzcn",
         "date": "2026-08-01",
-        "subjectId": "sub_jpg4zm73v20",
+        "subjectId": "sub_2heqck4uzcl",
         "slotKey": "6:p3",
         "kind": "lecture",
         "status": "present",
@@ -744,9 +744,9 @@
         "at": "2026-08-01T09:30:00.000Z"
       },
       {
-        "id": "rec_nlpxy0y3v22",
+        "id": "rec_cnr8g24uzcn",
         "date": "2026-08-03",
-        "subjectId": "sub_g7u31813v20",
+        "subjectId": "sub_4coerk9uzcl",
         "slotKey": "1:p1",
         "kind": "lecture",
         "status": "present",
@@ -754,9 +754,9 @@
         "at": "2026-08-03T09:30:00.000Z"
       },
       {
-        "id": "rec_hpirx8x3v22",
+        "id": "rec_4ywst5wuzcn",
         "date": "2026-08-03",
-        "subjectId": "sub_5pxgr843v20",
+        "subjectId": "sub_a2ezalkuzcl",
         "slotKey": "1:p2",
         "kind": "lecture",
         "status": "present",
@@ -764,9 +764,9 @@
         "at": "2026-08-03T09:30:00.000Z"
       },
       {
-        "id": "rec_ndo7zsn3v22",
+        "id": "rec_pmkcwhbuzcn",
         "date": "2026-08-03",
-        "subjectId": "sub_j9ik8v83v20",
+        "subjectId": "sub_hawx8esuzcl",
         "slotKey": "1:p3",
         "kind": "lecture",
         "status": "present",
@@ -774,9 +774,9 @@
         "at": "2026-08-03T09:30:00.000Z"
       },
       {
-        "id": "rec_z1scm8g3v22",
+        "id": "rec_m4d39upuzcn",
         "date": "2026-08-03",
-        "subjectId": "sub_l41p0si3v20",
+        "subjectId": "sub_wr1rzysuzcl",
         "slotKey": "1:p4",
         "kind": "lecture",
         "status": "present",
@@ -784,9 +784,9 @@
         "at": "2026-08-03T09:30:00.000Z"
       },
       {
-        "id": "rec_do6xwfj3v22",
+        "id": "rec_fqhu46fuzcn",
         "date": "2026-08-04",
-        "subjectId": "sub_g7u31813v20",
+        "subjectId": "sub_4coerk9uzcl",
         "slotKey": "2:p1",
         "kind": "lecture",
         "status": "present",
@@ -794,9 +794,9 @@
         "at": "2026-08-04T09:30:00.000Z"
       },
       {
-        "id": "rec_ab86sp83v22",
+        "id": "rec_pq77wnjuzcn",
         "date": "2026-08-04",
-        "subjectId": "sub_jpg4zm73v20",
+        "subjectId": "sub_2heqck4uzcl",
         "slotKey": "2:p2",
         "kind": "lecture",
         "status": "absent",
@@ -804,9 +804,9 @@
         "at": "2026-08-04T09:30:00.000Z"
       },
       {
-        "id": "rec_xrpnery3v22",
+        "id": "rec_iks5g7luzcn",
         "date": "2026-08-04",
-        "subjectId": "sub_j9ik8v83v20",
+        "subjectId": "sub_hawx8esuzcl",
         "slotKey": "2:p3",
         "kind": "lecture",
         "status": "present",
@@ -814,9 +814,9 @@
         "at": "2026-08-04T09:30:00.000Z"
       },
       {
-        "id": "rec_ocp0wma3v22",
+        "id": "rec_titmxpjuzcn",
         "date": "2026-08-04",
-        "subjectId": "sub_3l7fvcl3v20",
+        "subjectId": "sub_7ht74cduzcl",
         "slotKey": "2:p5",
         "kind": "lab",
         "status": "present",
@@ -824,9 +824,9 @@
         "at": "2026-08-04T09:30:00.000Z"
       },
       {
-        "id": "rec_2x2dg4c3v22",
+        "id": "rec_h3htgpluzcn",
         "date": "2026-08-05",
-        "subjectId": "sub_5pxgr843v20",
+        "subjectId": "sub_a2ezalkuzcl",
         "slotKey": "3:p1",
         "kind": "lecture",
         "status": "present",
@@ -834,9 +834,9 @@
         "at": "2026-08-05T09:30:00.000Z"
       },
       {
-        "id": "rec_ha4r83t3v22",
+        "id": "rec_0bhw0v1uzcn",
         "date": "2026-08-05",
-        "subjectId": "sub_g7u31813v20",
+        "subjectId": "sub_4coerk9uzcl",
         "slotKey": "3:p2",
         "kind": "lecture",
         "status": "present",
@@ -844,9 +844,9 @@
         "at": "2026-08-05T09:30:00.000Z"
       },
       {
-        "id": "rec_4u2opjd3v22",
+        "id": "rec_n6xq0wluzcn",
         "date": "2026-08-05",
-        "subjectId": "sub_l41p0si3v20",
+        "subjectId": "sub_wr1rzysuzcl",
         "slotKey": "3:p4",
         "kind": "lecture",
         "status": "present",
@@ -854,9 +854,9 @@
         "at": "2026-08-05T09:30:00.000Z"
       },
       {
-        "id": "rec_sz84fhi3v22",
+        "id": "rec_6x57i0euzcn",
         "date": "2026-08-05",
-        "subjectId": "sub_znwtexy3v20",
+        "subjectId": "sub_a08jrymuzcl",
         "slotKey": "3:p5",
         "kind": "lab",
         "status": "present",
@@ -864,9 +864,9 @@
         "at": "2026-08-05T09:30:00.000Z"
       },
       {
-        "id": "rec_40mtlqg3v22",
+        "id": "rec_001ulbguzcn",
         "date": "2026-08-06",
-        "subjectId": "sub_jpg4zm73v20",
+        "subjectId": "sub_2heqck4uzcl",
         "slotKey": "4:p1",
         "kind": "lecture",
         "status": "present",
@@ -874,9 +874,9 @@
         "at": "2026-08-06T09:30:00.000Z"
       },
       {
-        "id": "rec_t7c06q23v22",
+        "id": "rec_g5wdfjduzcn",
         "date": "2026-08-06",
-        "subjectId": "sub_j9ik8v83v20",
+        "subjectId": "sub_hawx8esuzcl",
         "slotKey": "4:p2",
         "kind": "lecture",
         "status": "present",
@@ -884,9 +884,9 @@
         "at": "2026-08-06T09:30:00.000Z"
       },
       {
-        "id": "rec_2mstq2e3v22",
+        "id": "rec_bq2fkoiuzcn",
         "date": "2026-08-06",
-        "subjectId": "sub_5pxgr843v20",
+        "subjectId": "sub_a2ezalkuzcl",
         "slotKey": "4:p3",
         "kind": "lecture",
         "status": "present",
@@ -894,9 +894,9 @@
         "at": "2026-08-06T09:30:00.000Z"
       },
       {
-        "id": "rec_0jad61i3v22",
+        "id": "rec_nw5sfenuzcn",
         "date": "2026-08-06",
-        "subjectId": "sub_l41p0si3v20",
+        "subjectId": "sub_wr1rzysuzcl",
         "slotKey": "4:p4",
         "kind": "lecture",
         "status": "present",
@@ -904,9 +904,9 @@
         "at": "2026-08-06T09:30:00.000Z"
       },
       {
-        "id": "rec_u61tv8b3v22",
+        "id": "rec_4dgtcq7uzcn",
         "date": "2026-08-07",
-        "subjectId": "sub_g7u31813v20",
+        "subjectId": "sub_4coerk9uzcl",
         "slotKey": "5:p1",
         "kind": "lecture",
         "status": "present",
@@ -914,9 +914,9 @@
         "at": "2026-08-07T09:30:00.000Z"
       },
       {
-        "id": "rec_rqzcupo3v22",
+        "id": "rec_rkgyev2uzcn",
         "date": "2026-08-07",
-        "subjectId": "sub_jpg4zm73v20",
+        "subjectId": "sub_2heqck4uzcl",
         "slotKey": "5:p2",
         "kind": "lecture",
         "status": "present",
@@ -924,9 +924,9 @@
         "at": "2026-08-07T09:30:00.000Z"
       },
       {
-        "id": "rec_xehnpoc3v22",
+        "id": "rec_wilu5m2uzcn",
         "date": "2026-08-07",
-        "subjectId": "sub_j9ik8v83v20",
+        "subjectId": "sub_hawx8esuzcl",
         "slotKey": "5:p4",
         "kind": "lecture",
         "status": "present",
@@ -934,9 +934,9 @@
         "at": "2026-08-07T09:30:00.000Z"
       },
       {
-        "id": "rec_3tqcd7l3v22",
+        "id": "rec_0c1af36uzcn",
         "date": "2026-08-07",
-        "subjectId": "sub_3l7fvcl3v20",
+        "subjectId": "sub_7ht74cduzcl",
         "slotKey": "5:p5",
         "kind": "lab",
         "status": "present",
@@ -944,9 +944,9 @@
         "at": "2026-08-07T09:30:00.000Z"
       },
       {
-        "id": "rec_sl07kps3v22",
+        "id": "rec_kofr9aluzcn",
         "date": "2026-08-08",
-        "subjectId": "sub_5pxgr843v20",
+        "subjectId": "sub_a2ezalkuzcl",
         "slotKey": "6:p2",
         "kind": "lecture",
         "status": "present",
@@ -954,9 +954,9 @@
         "at": "2026-08-08T09:30:00.000Z"
       },
       {
-        "id": "rec_eswmwqi3v22",
+        "id": "rec_zrhc19luzcn",
         "date": "2026-08-08",
-        "subjectId": "sub_jpg4zm73v20",
+        "subjectId": "sub_2heqck4uzcl",
         "slotKey": "6:p3",
         "kind": "lecture",
         "status": "present",
@@ -964,9 +964,9 @@
         "at": "2026-08-08T09:30:00.000Z"
       },
       {
-        "id": "rec_cuvr7at3v22",
+        "id": "rec_t64842kuzcn",
         "date": "2026-08-10",
-        "subjectId": "sub_g7u31813v20",
+        "subjectId": "sub_4coerk9uzcl",
         "slotKey": "1:p1",
         "kind": "lecture",
         "status": "present",
@@ -974,9 +974,9 @@
         "at": "2026-08-10T09:30:00.000Z"
       },
       {
-        "id": "rec_7603bw43v22",
+        "id": "rec_c2jwvl9uzcn",
         "date": "2026-08-10",
-        "subjectId": "sub_5pxgr843v20",
+        "subjectId": "sub_a2ezalkuzcl",
         "slotKey": "1:p2",
         "kind": "lecture",
         "status": "present",
@@ -984,9 +984,9 @@
         "at": "2026-08-10T09:30:00.000Z"
       },
       {
-        "id": "rec_uy0xy1h3v22",
+        "id": "rec_dibknyuuzcn",
         "date": "2026-08-10",
-        "subjectId": "sub_j9ik8v83v20",
+        "subjectId": "sub_hawx8esuzcl",
         "slotKey": "1:p3",
         "kind": "lecture",
         "status": "present",
@@ -994,9 +994,9 @@
         "at": "2026-08-10T09:30:00.000Z"
       },
       {
-        "id": "rec_e7ez9dz3v22",
+        "id": "rec_cylliwkuzcn",
         "date": "2026-08-10",
-        "subjectId": "sub_l41p0si3v20",
+        "subjectId": "sub_wr1rzysuzcl",
         "slotKey": "1:p4",
         "kind": "lecture",
         "status": "present",
@@ -1004,9 +1004,9 @@
         "at": "2026-08-10T09:30:00.000Z"
       },
       {
-        "id": "rec_kwgdbiv3v22",
+        "id": "rec_k76foewuzcn",
         "date": "2026-08-11",
-        "subjectId": "sub_g7u31813v20",
+        "subjectId": "sub_4coerk9uzcl",
         "slotKey": "2:p1",
         "kind": "lecture",
         "status": "present",
@@ -1014,9 +1014,9 @@
         "at": "2026-08-11T09:30:00.000Z"
       },
       {
-        "id": "rec_aks0jfw3v22",
+        "id": "rec_bxamm9uuzcn",
         "date": "2026-08-11",
-        "subjectId": "sub_jpg4zm73v20",
+        "subjectId": "sub_2heqck4uzcl",
         "slotKey": "2:p2",
         "kind": "lecture",
         "status": "cancelled",
@@ -1024,9 +1024,9 @@
         "at": "2026-08-11T09:30:00.000Z"
       },
       {
-        "id": "rec_5yohe9d3v22",
+        "id": "rec_54qfmpauzcn",
         "date": "2026-08-11",
-        "subjectId": "sub_j9ik8v83v20",
+        "subjectId": "sub_hawx8esuzcl",
         "slotKey": "2:p3",
         "kind": "lecture",
         "status": "present",
@@ -1034,9 +1034,9 @@
         "at": "2026-08-11T09:30:00.000Z"
       },
       {
-        "id": "rec_oatp47q3v22",
+        "id": "rec_b662iecuzcn",
         "date": "2026-08-11",
-        "subjectId": "sub_3l7fvcl3v20",
+        "subjectId": "sub_7ht74cduzcl",
         "slotKey": "2:p5",
         "kind": "lab",
         "status": "present",
@@ -1044,9 +1044,9 @@
         "at": "2026-08-11T09:30:00.000Z"
       },
       {
-        "id": "rec_9eldool3v22",
+        "id": "rec_o4gfsqcuzcn",
         "date": "2026-08-12",
-        "subjectId": "sub_5pxgr843v20",
+        "subjectId": "sub_a2ezalkuzcl",
         "slotKey": "3:p1",
         "kind": "lecture",
         "status": "present",
@@ -1054,9 +1054,9 @@
         "at": "2026-08-12T09:30:00.000Z"
       },
       {
-        "id": "rec_u3f5wt93v22",
+        "id": "rec_nz4kx2yuzcn",
         "date": "2026-08-12",
-        "subjectId": "sub_g7u31813v20",
+        "subjectId": "sub_4coerk9uzcl",
         "slotKey": "3:p2",
         "kind": "lecture",
         "status": "present",
@@ -1064,9 +1064,9 @@
         "at": "2026-08-12T09:30:00.000Z"
       },
       {
-        "id": "rec_akdis3o3v22",
+        "id": "rec_rrepf0xuzcn",
         "date": "2026-08-12",
-        "subjectId": "sub_l41p0si3v20",
+        "subjectId": "sub_wr1rzysuzcl",
         "slotKey": "3:p4",
         "kind": "lecture",
         "status": "present",
@@ -1074,9 +1074,9 @@
         "at": "2026-08-12T09:30:00.000Z"
       },
       {
-        "id": "rec_m0yyb4u3v22",
+        "id": "rec_i696bueuzcn",
         "date": "2026-08-12",
-        "subjectId": "sub_znwtexy3v20",
+        "subjectId": "sub_a08jrymuzcl",
         "slotKey": "3:p5",
         "kind": "lab",
         "status": "present",
@@ -1084,9 +1084,9 @@
         "at": "2026-08-12T09:30:00.000Z"
       },
       {
-        "id": "rec_6bu78fo3v22",
+        "id": "rec_ovfyopeuzcn",
         "date": "2026-08-13",
-        "subjectId": "sub_jpg4zm73v20",
+        "subjectId": "sub_2heqck4uzcl",
         "slotKey": "4:p1",
         "kind": "lecture",
         "status": "present",
@@ -1094,9 +1094,9 @@
         "at": "2026-08-13T09:30:00.000Z"
       },
       {
-        "id": "rec_mbpwnn93v22",
+        "id": "rec_uf9grc5uzcn",
         "date": "2026-08-13",
-        "subjectId": "sub_j9ik8v83v20",
+        "subjectId": "sub_hawx8esuzcl",
         "slotKey": "4:p2",
         "kind": "lecture",
         "status": "present",
@@ -1104,9 +1104,9 @@
         "at": "2026-08-13T09:30:00.000Z"
       },
       {
-        "id": "rec_yptf5az3v22",
+        "id": "rec_91pwcfhuzcn",
         "date": "2026-08-13",
-        "subjectId": "sub_5pxgr843v20",
+        "subjectId": "sub_a2ezalkuzcl",
         "slotKey": "4:p3",
         "kind": "lecture",
         "status": "absent",
@@ -1114,9 +1114,9 @@
         "at": "2026-08-13T09:30:00.000Z"
       },
       {
-        "id": "rec_zq0d44s3v22",
+        "id": "rec_9nzcfdsuzcn",
         "date": "2026-08-13",
-        "subjectId": "sub_l41p0si3v20",
+        "subjectId": "sub_wr1rzysuzcl",
         "slotKey": "4:p4",
         "kind": "lecture",
         "status": "present",
@@ -1124,9 +1124,9 @@
         "at": "2026-08-13T09:30:00.000Z"
       },
       {
-        "id": "rec_djjcj1p3v22",
+        "id": "rec_3iu2meduzcn",
         "date": "2026-08-14",
-        "subjectId": "sub_g7u31813v20",
+        "subjectId": "sub_4coerk9uzcl",
         "slotKey": "5:p1",
         "kind": "lecture",
         "status": "present",
@@ -1134,9 +1134,9 @@
         "at": "2026-08-14T09:30:00.000Z"
       },
       {
-        "id": "rec_grmubye3v22",
+        "id": "rec_gjb6tb2uzcn",
         "date": "2026-08-14",
-        "subjectId": "sub_jpg4zm73v20",
+        "subjectId": "sub_2heqck4uzcl",
         "slotKey": "5:p2",
         "kind": "lecture",
         "status": "absent",
@@ -1144,9 +1144,9 @@
         "at": "2026-08-14T09:30:00.000Z"
       },
       {
-        "id": "rec_xs26xj43v22",
+        "id": "rec_p83ccypuzcn",
         "date": "2026-08-14",
-        "subjectId": "sub_j9ik8v83v20",
+        "subjectId": "sub_hawx8esuzcl",
         "slotKey": "5:p4",
         "kind": "lecture",
         "status": "present",
@@ -1154,9 +1154,9 @@
         "at": "2026-08-14T09:30:00.000Z"
       },
       {
-        "id": "rec_oqy2cq23v22",
+        "id": "rec_bp7qma3uzcn",
         "date": "2026-08-14",
-        "subjectId": "sub_3l7fvcl3v20",
+        "subjectId": "sub_7ht74cduzcl",
         "slotKey": "5:p5",
         "kind": "lab",
         "status": "present",
@@ -1164,9 +1164,9 @@
         "at": "2026-08-14T09:30:00.000Z"
       },
       {
-        "id": "rec_n1ocyis3v22",
+        "id": "rec_ruirfyxuzcn",
         "date": "2026-08-17",
-        "subjectId": "sub_g7u31813v20",
+        "subjectId": "sub_4coerk9uzcl",
         "slotKey": "1:p1",
         "kind": "lecture",
         "status": "present",
@@ -1174,9 +1174,9 @@
         "at": "2026-08-17T09:30:00.000Z"
       },
       {
-        "id": "rec_7nu8nct3v22",
+        "id": "rec_2zn2n48uzcn",
         "date": "2026-08-17",
-        "subjectId": "sub_5pxgr843v20",
+        "subjectId": "sub_a2ezalkuzcl",
         "slotKey": "1:p2",
         "kind": "lecture",
         "status": "absent",
@@ -1184,9 +1184,9 @@
         "at": "2026-08-17T09:30:00.000Z"
       },
       {
-        "id": "rec_n1dhyoi3v22",
+        "id": "rec_0ep38vruzcn",
         "date": "2026-08-17",
-        "subjectId": "sub_j9ik8v83v20",
+        "subjectId": "sub_hawx8esuzcl",
         "slotKey": "1:p3",
         "kind": "lecture",
         "status": "present",
@@ -1194,9 +1194,9 @@
         "at": "2026-08-17T09:30:00.000Z"
       },
       {
-        "id": "rec_f44fk4u3v22",
+        "id": "rec_bv2ci8duzcn",
         "date": "2026-08-17",
-        "subjectId": "sub_l41p0si3v20",
+        "subjectId": "sub_wr1rzysuzcl",
         "slotKey": "1:p4",
         "kind": "lecture",
         "status": "present",
@@ -1204,9 +1204,9 @@
         "at": "2026-08-17T09:30:00.000Z"
       },
       {
-        "id": "rec_bi8ftga3v22",
+        "id": "rec_fjwlh1quzcn",
         "date": "2026-08-18",
-        "subjectId": "sub_g7u31813v20",
+        "subjectId": "sub_4coerk9uzcl",
         "slotKey": "2:p1",
         "kind": "lecture",
         "status": "present",
@@ -1214,9 +1214,9 @@
         "at": "2026-08-18T09:30:00.000Z"
       },
       {
-        "id": "rec_jsda8d13v22",
+        "id": "rec_9fr4it7uzcn",
         "date": "2026-08-18",
-        "subjectId": "sub_jpg4zm73v20",
+        "subjectId": "sub_2heqck4uzcl",
         "slotKey": "2:p2",
         "kind": "lecture",
         "status": "present",
@@ -1224,9 +1224,9 @@
         "at": "2026-08-18T09:30:00.000Z"
       },
       {
-        "id": "rec_b1c9x3p3v22",
+        "id": "rec_ek3yyqbuzcn",
         "date": "2026-08-18",
-        "subjectId": "sub_j9ik8v83v20",
+        "subjectId": "sub_hawx8esuzcl",
         "slotKey": "2:p3",
         "kind": "lecture",
         "status": "present",
@@ -1234,9 +1234,9 @@
         "at": "2026-08-18T09:30:00.000Z"
       },
       {
-        "id": "rec_e6cgptl3v22",
+        "id": "rec_3he64zluzcn",
         "date": "2026-08-18",
-        "subjectId": "sub_3l7fvcl3v20",
+        "subjectId": "sub_7ht74cduzcl",
         "slotKey": "2:p5",
         "kind": "lab",
         "status": "present",
@@ -1244,9 +1244,9 @@
         "at": "2026-08-18T09:30:00.000Z"
       },
       {
-        "id": "rec_4cwgl6p3v22",
+        "id": "rec_pdn2946uzcn",
         "date": "2026-08-19",
-        "subjectId": "sub_5pxgr843v20",
+        "subjectId": "sub_a2ezalkuzcl",
         "slotKey": "3:p1",
         "kind": "lecture",
         "status": "present",
@@ -1254,9 +1254,9 @@
         "at": "2026-08-19T09:30:00.000Z"
       },
       {
-        "id": "rec_k50gyov3v22",
+        "id": "rec_oqt1ipzuzcn",
         "date": "2026-08-19",
-        "subjectId": "sub_g7u31813v20",
+        "subjectId": "sub_4coerk9uzcl",
         "slotKey": "3:p2",
         "kind": "lecture",
         "status": "present",
@@ -1264,9 +1264,9 @@
         "at": "2026-08-19T09:30:00.000Z"
       },
       {
-        "id": "rec_xjlqos43v22",
+        "id": "rec_nnt51youzcn",
         "date": "2026-08-19",
-        "subjectId": "sub_l41p0si3v20",
+        "subjectId": "sub_wr1rzysuzcl",
         "slotKey": "3:p4",
         "kind": "lecture",
         "status": "present",
@@ -1274,9 +1274,9 @@
         "at": "2026-08-19T09:30:00.000Z"
       },
       {
-        "id": "rec_cyebzu83v22",
+        "id": "rec_cpe522euzcn",
         "date": "2026-08-19",
-        "subjectId": "sub_znwtexy3v20",
+        "subjectId": "sub_a08jrymuzcl",
         "slotKey": "3:p5",
         "kind": "lab",
         "status": "present",
@@ -1284,9 +1284,9 @@
         "at": "2026-08-19T09:30:00.000Z"
       },
       {
-        "id": "rec_xk7tyha3v22",
+        "id": "rec_nzla7dnuzcn",
         "date": "2026-08-20",
-        "subjectId": "sub_jpg4zm73v20",
+        "subjectId": "sub_2heqck4uzcl",
         "slotKey": "4:p1",
         "kind": "lecture",
         "status": "absent",
@@ -1294,9 +1294,9 @@
         "at": "2026-08-20T09:30:00.000Z"
       },
       {
-        "id": "rec_ypkhzfy3v22",
+        "id": "rec_tya56lnuzcn",
         "date": "2026-08-20",
-        "subjectId": "sub_j9ik8v83v20",
+        "subjectId": "sub_hawx8esuzcl",
         "slotKey": "4:p2",
         "kind": "lecture",
         "status": "present",
@@ -1304,9 +1304,9 @@
         "at": "2026-08-20T09:30:00.000Z"
       },
       {
-        "id": "rec_ziuei2t3v22",
+        "id": "rec_nw71c9buzcn",
         "date": "2026-08-20",
-        "subjectId": "sub_5pxgr843v20",
+        "subjectId": "sub_a2ezalkuzcl",
         "slotKey": "4:p3",
         "kind": "lecture",
         "status": "absent",
@@ -1314,9 +1314,9 @@
         "at": "2026-08-20T09:30:00.000Z"
       },
       {
-        "id": "rec_owyp9i83v22",
+        "id": "rec_f2d3t0xuzcn",
         "date": "2026-08-20",
-        "subjectId": "sub_l41p0si3v20",
+        "subjectId": "sub_wr1rzysuzcl",
         "slotKey": "4:p4",
         "kind": "lecture",
         "status": "present",
@@ -1324,9 +1324,9 @@
         "at": "2026-08-20T09:30:00.000Z"
       },
       {
-        "id": "rec_4libtbm3v22",
+        "id": "rec_yk4qmiquzcn",
         "date": "2026-08-21",
-        "subjectId": "sub_g7u31813v20",
+        "subjectId": "sub_4coerk9uzcl",
         "slotKey": "5:p1",
         "kind": "lecture",
         "status": "present",
@@ -1334,9 +1334,9 @@
         "at": "2026-08-21T09:30:00.000Z"
       },
       {
-        "id": "rec_i93ci5h3v22",
+        "id": "rec_7sm0wsauzcn",
         "date": "2026-08-21",
-        "subjectId": "sub_jpg4zm73v20",
+        "subjectId": "sub_2heqck4uzcl",
         "slotKey": "5:p2",
         "kind": "lecture",
         "status": "absent",
@@ -1344,9 +1344,9 @@
         "at": "2026-08-21T09:30:00.000Z"
       },
       {
-        "id": "rec_jegolfr3v22",
+        "id": "rec_g3gdcdbuzcn",
         "date": "2026-08-21",
-        "subjectId": "sub_j9ik8v83v20",
+        "subjectId": "sub_hawx8esuzcl",
         "slotKey": "5:p4",
         "kind": "lecture",
         "status": "present",
@@ -1354,9 +1354,9 @@
         "at": "2026-08-21T09:30:00.000Z"
       },
       {
-        "id": "rec_facixrc3v22",
+        "id": "rec_1969ajguzcn",
         "date": "2026-08-21",
-        "subjectId": "sub_3l7fvcl3v20",
+        "subjectId": "sub_7ht74cduzcl",
         "slotKey": "5:p5",
         "kind": "lab",
         "status": "present",
@@ -1364,9 +1364,9 @@
         "at": "2026-08-21T09:30:00.000Z"
       },
       {
-        "id": "rec_vim1hyw3v22",
+        "id": "rec_mktyidauzcn",
         "date": "2026-08-22",
-        "subjectId": "sub_5pxgr843v20",
+        "subjectId": "sub_a2ezalkuzcl",
         "slotKey": "6:p2",
         "kind": "lecture",
         "status": "absent",
@@ -1374,9 +1374,9 @@
         "at": "2026-08-22T09:30:00.000Z"
       },
       {
-        "id": "rec_69s0y9t3v22",
+        "id": "rec_3wlqnxxuzcn",
         "date": "2026-08-22",
-        "subjectId": "sub_jpg4zm73v20",
+        "subjectId": "sub_2heqck4uzcl",
         "slotKey": "6:p3",
         "kind": "lecture",
         "status": "present",
@@ -1384,9 +1384,9 @@
         "at": "2026-08-22T09:30:00.000Z"
       },
       {
-        "id": "rec_qu49hpp3v22",
+        "id": "rec_8467z9muzcn",
         "date": "2026-08-24",
-        "subjectId": "sub_g7u31813v20",
+        "subjectId": "sub_4coerk9uzcl",
         "slotKey": "1:p1",
         "kind": "lecture",
         "status": "present",
@@ -1394,9 +1394,9 @@
         "at": "2026-08-24T09:30:00.000Z"
       },
       {
-        "id": "rec_4h7prfr3v22",
+        "id": "rec_3ja3an4uzcn",
         "date": "2026-08-24",
-        "subjectId": "sub_5pxgr843v20",
+        "subjectId": "sub_a2ezalkuzcl",
         "slotKey": "1:p2",
         "kind": "lecture",
         "status": "present",
@@ -1404,9 +1404,9 @@
         "at": "2026-08-24T09:30:00.000Z"
       },
       {
-        "id": "rec_i3uo9953v22",
+        "id": "rec_d5mieqhuzcn",
         "date": "2026-08-24",
-        "subjectId": "sub_j9ik8v83v20",
+        "subjectId": "sub_hawx8esuzcl",
         "slotKey": "1:p3",
         "kind": "lecture",
         "status": "present",
@@ -1414,9 +1414,9 @@
         "at": "2026-08-24T09:30:00.000Z"
       },
       {
-        "id": "rec_pz3fvx93v22",
+        "id": "rec_9pl9eohuzcn",
         "date": "2026-08-24",
-        "subjectId": "sub_l41p0si3v20",
+        "subjectId": "sub_wr1rzysuzcl",
         "slotKey": "1:p4",
         "kind": "lecture",
         "status": "present",
@@ -1424,9 +1424,9 @@
         "at": "2026-08-24T09:30:00.000Z"
       },
       {
-        "id": "rec_zpx70ux3v22",
+        "id": "rec_subxbpfuzcn",
         "date": "2026-08-25",
-        "subjectId": "sub_g7u31813v20",
+        "subjectId": "sub_4coerk9uzcl",
         "slotKey": "2:p1",
         "kind": "lecture",
         "status": "present",
@@ -1434,9 +1434,9 @@
         "at": "2026-08-25T09:30:00.000Z"
       },
       {
-        "id": "rec_eag3eqj3v22",
+        "id": "rec_8k4e4qzuzcn",
         "date": "2026-08-25",
-        "subjectId": "sub_jpg4zm73v20",
+        "subjectId": "sub_2heqck4uzcl",
         "slotKey": "2:p2",
         "kind": "lecture",
         "status": "present",
@@ -1444,9 +1444,9 @@
         "at": "2026-08-25T09:30:00.000Z"
       },
       {
-        "id": "rec_q6bgftu3v22",
+        "id": "rec_jiura0ruzcn",
         "date": "2026-08-25",
-        "subjectId": "sub_j9ik8v83v20",
+        "subjectId": "sub_hawx8esuzcl",
         "slotKey": "2:p3",
         "kind": "lecture",
         "status": "present",
@@ -1454,9 +1454,9 @@
         "at": "2026-08-25T09:30:00.000Z"
       },
       {
-        "id": "rec_7be0sdc3v22",
+        "id": "rec_8jzi3mfuzcn",
         "date": "2026-08-25",
-        "subjectId": "sub_3l7fvcl3v20",
+        "subjectId": "sub_7ht74cduzcl",
         "slotKey": "2:p5",
         "kind": "lab",
         "status": "present",
@@ -1464,9 +1464,9 @@
         "at": "2026-08-25T09:30:00.000Z"
       },
       {
-        "id": "rec_yvyxbf23v22",
+        "id": "rec_rjaftjnuzcn",
         "date": "2026-08-26",
-        "subjectId": "sub_5pxgr843v20",
+        "subjectId": "sub_a2ezalkuzcl",
         "slotKey": "3:p1",
         "kind": "lecture",
         "status": "present",
@@ -1474,9 +1474,9 @@
         "at": "2026-08-26T09:30:00.000Z"
       },
       {
-        "id": "rec_q2fxiuu3v22",
+        "id": "rec_ylqkciiuzcn",
         "date": "2026-08-26",
-        "subjectId": "sub_g7u31813v20",
+        "subjectId": "sub_4coerk9uzcl",
         "slotKey": "3:p2",
         "kind": "lecture",
         "status": "present",
@@ -1484,9 +1484,9 @@
         "at": "2026-08-26T09:30:00.000Z"
       },
       {
-        "id": "rec_m9n9d2n3v22",
+        "id": "rec_zmy7hc3uzcn",
         "date": "2026-08-26",
-        "subjectId": "sub_l41p0si3v20",
+        "subjectId": "sub_wr1rzysuzcl",
         "slotKey": "3:p4",
         "kind": "lecture",
         "status": "present",
@@ -1494,9 +1494,9 @@
         "at": "2026-08-26T09:30:00.000Z"
       },
       {
-        "id": "rec_ivnq7b33v22",
+        "id": "rec_oaq7cfxuzcn",
         "date": "2026-08-26",
-        "subjectId": "sub_znwtexy3v20",
+        "subjectId": "sub_a08jrymuzcl",
         "slotKey": "3:p5",
         "kind": "lab",
         "status": "present",
@@ -1504,9 +1504,9 @@
         "at": "2026-08-26T09:30:00.000Z"
       },
       {
-        "id": "rec_na860ag3v22",
+        "id": "rec_tbsvzwkuzcn",
         "date": "2026-08-27",
-        "subjectId": "sub_jpg4zm73v20",
+        "subjectId": "sub_2heqck4uzcl",
         "slotKey": "4:p1",
         "kind": "lecture",
         "status": "absent",
@@ -1514,9 +1514,9 @@
         "at": "2026-08-27T09:30:00.000Z"
       },
       {
-        "id": "rec_kxzyoni3v22",
+        "id": "rec_dl4p75cuzcn",
         "date": "2026-08-27",
-        "subjectId": "sub_j9ik8v83v20",
+        "subjectId": "sub_hawx8esuzcl",
         "slotKey": "4:p2",
         "kind": "lecture",
         "status": "present",
@@ -1524,9 +1524,9 @@
         "at": "2026-08-27T09:30:00.000Z"
       },
       {
-        "id": "rec_ibuknrw3v22",
+        "id": "rec_5jwnq7xuzcn",
         "date": "2026-08-27",
-        "subjectId": "sub_5pxgr843v20",
+        "subjectId": "sub_a2ezalkuzcl",
         "slotKey": "4:p3",
         "kind": "lecture",
         "status": "present",
@@ -1534,9 +1534,9 @@
         "at": "2026-08-27T09:30:00.000Z"
       },
       {
-        "id": "rec_dzzz79g3v22",
+        "id": "rec_t6qveumuzcn",
         "date": "2026-08-27",
-        "subjectId": "sub_l41p0si3v20",
+        "subjectId": "sub_wr1rzysuzcl",
         "slotKey": "4:p4",
         "kind": "lecture",
         "status": "present",
@@ -1544,9 +1544,9 @@
         "at": "2026-08-27T09:30:00.000Z"
       },
       {
-        "id": "rec_e2tpcfb3v22",
+        "id": "rec_1kb0ok7uzcn",
         "date": "2026-08-29",
-        "subjectId": "sub_5pxgr843v20",
+        "subjectId": "sub_a2ezalkuzcl",
         "slotKey": "6:p2",
         "kind": "lecture",
         "status": "absent",
@@ -1554,9 +1554,9 @@
         "at": "2026-08-29T09:30:00.000Z"
       },
       {
-        "id": "rec_l8t3use3v22",
+        "id": "rec_h6i010duzcn",
         "date": "2026-08-29",
-        "subjectId": "sub_jpg4zm73v20",
+        "subjectId": "sub_2heqck4uzcl",
         "slotKey": "6:p3",
         "kind": "lecture",
         "status": "absent",
@@ -1564,9 +1564,9 @@
         "at": "2026-08-29T09:30:00.000Z"
       },
       {
-        "id": "rec_nk9seqa3v22",
+        "id": "rec_04dvhz3uzcn",
         "date": "2026-08-31",
-        "subjectId": "sub_g7u31813v20",
+        "subjectId": "sub_4coerk9uzcl",
         "slotKey": "1:p1",
         "kind": "lecture",
         "status": "leave",
@@ -1574,9 +1574,9 @@
         "at": "2026-08-31T09:30:00.000Z"
       },
       {
-        "id": "rec_fzoj52h3v22",
+        "id": "rec_gph3ehjuzcn",
         "date": "2026-08-31",
-        "subjectId": "sub_5pxgr843v20",
+        "subjectId": "sub_a2ezalkuzcl",
         "slotKey": "1:p2",
         "kind": "lecture",
         "status": "absent",
@@ -1584,9 +1584,9 @@
         "at": "2026-08-31T09:30:00.000Z"
       },
       {
-        "id": "rec_1ag79s13v22",
+        "id": "rec_chu7dn8uzcn",
         "date": "2026-08-31",
-        "subjectId": "sub_j9ik8v83v20",
+        "subjectId": "sub_hawx8esuzcl",
         "slotKey": "1:p3",
         "kind": "lecture",
         "status": "present",
@@ -1594,9 +1594,9 @@
         "at": "2026-08-31T09:30:00.000Z"
       },
       {
-        "id": "rec_d5nfz803v22",
+        "id": "rec_pz87rmhuzcn",
         "date": "2026-08-31",
-        "subjectId": "sub_l41p0si3v20",
+        "subjectId": "sub_wr1rzysuzcl",
         "slotKey": "1:p4",
         "kind": "lecture",
         "status": "present",
@@ -1604,9 +1604,9 @@
         "at": "2026-08-31T09:30:00.000Z"
       },
       {
-        "id": "rec_s0lgepp3v22",
+        "id": "rec_dzd8hlzuzcn",
         "date": "2026-09-01",
-        "subjectId": "sub_g7u31813v20",
+        "subjectId": "sub_4coerk9uzcl",
         "slotKey": "2:p1",
         "kind": "lecture",
         "status": "present",
@@ -1614,9 +1614,9 @@
         "at": "2026-09-01T09:30:00.000Z"
       },
       {
-        "id": "rec_tjd205g3v22",
+        "id": "rec_laqa7lhuzcn",
         "date": "2026-09-01",
-        "subjectId": "sub_jpg4zm73v20",
+        "subjectId": "sub_2heqck4uzcl",
         "slotKey": "2:p2",
         "kind": "lecture",
         "status": "present",
@@ -1624,9 +1624,9 @@
         "at": "2026-09-01T09:30:00.000Z"
       },
       {
-        "id": "rec_vk2hez43v22",
+        "id": "rec_ui2q4g6uzcn",
         "date": "2026-09-01",
-        "subjectId": "sub_j9ik8v83v20",
+        "subjectId": "sub_hawx8esuzcl",
         "slotKey": "2:p3",
         "kind": "lecture",
         "status": "present",
@@ -1634,9 +1634,9 @@
         "at": "2026-09-01T09:30:00.000Z"
       },
       {
-        "id": "rec_yeniqa53v22",
+        "id": "rec_7w23ic7uzcn",
         "date": "2026-09-01",
-        "subjectId": "sub_3l7fvcl3v20",
+        "subjectId": "sub_7ht74cduzcl",
         "slotKey": "2:p5",
         "kind": "lab",
         "status": "present",
@@ -1644,9 +1644,9 @@
         "at": "2026-09-01T09:30:00.000Z"
       },
       {
-        "id": "rec_4g5ipjl3v22",
+        "id": "rec_m57y0nkuzcn",
         "date": "2026-09-02",
-        "subjectId": "sub_5pxgr843v20",
+        "subjectId": "sub_a2ezalkuzcl",
         "slotKey": "3:p1",
         "kind": "lecture",
         "status": "leave",
@@ -1654,9 +1654,9 @@
         "at": "2026-09-02T09:30:00.000Z"
       },
       {
-        "id": "rec_la5tf0t3v22",
+        "id": "rec_b6fu1gouzcn",
         "date": "2026-09-02",
-        "subjectId": "sub_g7u31813v20",
+        "subjectId": "sub_4coerk9uzcl",
         "slotKey": "3:p2",
         "kind": "lecture",
         "status": "present",
@@ -1664,9 +1664,9 @@
         "at": "2026-09-02T09:30:00.000Z"
       },
       {
-        "id": "rec_g73zy303v22",
+        "id": "rec_1jfge45uzcn",
         "date": "2026-09-02",
-        "subjectId": "sub_l41p0si3v20",
+        "subjectId": "sub_wr1rzysuzcl",
         "slotKey": "3:p4",
         "kind": "lecture",
         "status": "present",
@@ -1674,9 +1674,9 @@
         "at": "2026-09-02T09:30:00.000Z"
       },
       {
-        "id": "rec_h2ueuwz3v22",
+        "id": "rec_afh0g8ouzcn",
         "date": "2026-09-02",
-        "subjectId": "sub_znwtexy3v20",
+        "subjectId": "sub_a08jrymuzcl",
         "slotKey": "3:p5",
         "kind": "lab",
         "status": "present",
@@ -1684,9 +1684,9 @@
         "at": "2026-09-02T09:30:00.000Z"
       },
       {
-        "id": "rec_f9dwc0a3v22",
+        "id": "rec_yc501gsuzcn",
         "date": "2026-09-03",
-        "subjectId": "sub_jpg4zm73v20",
+        "subjectId": "sub_2heqck4uzcl",
         "slotKey": "4:p1",
         "kind": "lecture",
         "status": "present",
@@ -1694,9 +1694,9 @@
         "at": "2026-09-03T09:30:00.000Z"
       },
       {
-        "id": "rec_73ldftj3v22",
+        "id": "rec_qowml4ruzcn",
         "date": "2026-09-03",
-        "subjectId": "sub_j9ik8v83v20",
+        "subjectId": "sub_hawx8esuzcl",
         "slotKey": "4:p2",
         "kind": "lecture",
         "status": "present",
@@ -1704,9 +1704,9 @@
         "at": "2026-09-03T09:30:00.000Z"
       },
       {
-        "id": "rec_o3462vc3v22",
+        "id": "rec_popp2vhuzco",
         "date": "2026-09-03",
-        "subjectId": "sub_5pxgr843v20",
+        "subjectId": "sub_a2ezalkuzcl",
         "slotKey": "4:p3",
         "kind": "lecture",
         "status": "present",
@@ -1714,9 +1714,9 @@
         "at": "2026-09-03T09:30:00.000Z"
       },
       {
-        "id": "rec_pag1nol3v22",
+        "id": "rec_k44m6k7uzco",
         "date": "2026-09-03",
-        "subjectId": "sub_l41p0si3v20",
+        "subjectId": "sub_wr1rzysuzcl",
         "slotKey": "4:p4",
         "kind": "lecture",
         "status": "present",
@@ -1724,9 +1724,9 @@
         "at": "2026-09-03T09:30:00.000Z"
       },
       {
-        "id": "rec_myt5bfy3v22",
+        "id": "rec_d0p0zfguzco",
         "date": "2026-09-05",
-        "subjectId": "sub_5pxgr843v20",
+        "subjectId": "sub_a2ezalkuzcl",
         "slotKey": "6:p2",
         "kind": "lecture",
         "status": "present",
@@ -1734,9 +1734,9 @@
         "at": "2026-09-05T09:30:00.000Z"
       },
       {
-        "id": "rec_754woum3v22",
+        "id": "rec_idf29zpuzco",
         "date": "2026-09-05",
-        "subjectId": "sub_jpg4zm73v20",
+        "subjectId": "sub_2heqck4uzcl",
         "slotKey": "6:p3",
         "kind": "lecture",
         "status": "absent",
@@ -1744,9 +1744,9 @@
         "at": "2026-09-05T09:30:00.000Z"
       },
       {
-        "id": "rec_94f685j3v23",
+        "id": "rec_tiap7acuzco",
         "date": "2026-09-07",
-        "subjectId": "sub_g7u31813v20",
+        "subjectId": "sub_4coerk9uzcl",
         "slotKey": "1:p1",
         "kind": "lecture",
         "status": "present",
@@ -1754,9 +1754,9 @@
         "at": "2026-09-07T09:30:00.000Z"
       },
       {
-        "id": "rec_f1rr53g3v23",
+        "id": "rec_94oqv7nuzco",
         "date": "2026-09-07",
-        "subjectId": "sub_5pxgr843v20",
+        "subjectId": "sub_a2ezalkuzcl",
         "slotKey": "1:p2",
         "kind": "lecture",
         "status": "absent",
@@ -1764,9 +1764,9 @@
         "at": "2026-09-07T09:30:00.000Z"
       },
       {
-        "id": "rec_4wxlu3b3v23",
+        "id": "rec_siyytp3uzco",
         "date": "2026-09-07",
-        "subjectId": "sub_j9ik8v83v20",
+        "subjectId": "sub_hawx8esuzcl",
         "slotKey": "1:p3",
         "kind": "lecture",
         "status": "present",
@@ -1774,9 +1774,9 @@
         "at": "2026-09-07T09:30:00.000Z"
       },
       {
-        "id": "rec_l5oljr53v23",
+        "id": "rec_glghinpuzco",
         "date": "2026-09-07",
-        "subjectId": "sub_l41p0si3v20",
+        "subjectId": "sub_wr1rzysuzcl",
         "slotKey": "1:p4",
         "kind": "lecture",
         "status": "present",
@@ -1784,9 +1784,9 @@
         "at": "2026-09-07T09:30:00.000Z"
       },
       {
-        "id": "rec_51rp7rq3v23",
+        "id": "rec_mv9o0o5uzco",
         "date": "2026-09-08",
-        "subjectId": "sub_g7u31813v20",
+        "subjectId": "sub_4coerk9uzcl",
         "slotKey": "2:p1",
         "kind": "lecture",
         "status": "present",
@@ -1794,9 +1794,9 @@
         "at": "2026-09-08T09:30:00.000Z"
       },
       {
-        "id": "rec_h1i34th3v23",
+        "id": "rec_w7d7bg7uzco",
         "date": "2026-09-08",
-        "subjectId": "sub_jpg4zm73v20",
+        "subjectId": "sub_2heqck4uzcl",
         "slotKey": "2:p2",
         "kind": "lecture",
         "status": "present",
@@ -1804,9 +1804,9 @@
         "at": "2026-09-08T09:30:00.000Z"
       },
       {
-        "id": "rec_x8vi1re3v23",
+        "id": "rec_1rsowuluzco",
         "date": "2026-09-08",
-        "subjectId": "sub_j9ik8v83v20",
+        "subjectId": "sub_hawx8esuzcl",
         "slotKey": "2:p3",
         "kind": "lecture",
         "status": "present",
@@ -1814,9 +1814,9 @@
         "at": "2026-09-08T09:30:00.000Z"
       },
       {
-        "id": "rec_xkfspf63v23",
+        "id": "rec_judjavouzco",
         "date": "2026-09-08",
-        "subjectId": "sub_3l7fvcl3v20",
+        "subjectId": "sub_7ht74cduzcl",
         "slotKey": "2:p5",
         "kind": "lab",
         "status": "present",
@@ -1824,9 +1824,9 @@
         "at": "2026-09-08T09:30:00.000Z"
       },
       {
-        "id": "rec_rczyr1o3v23",
+        "id": "rec_8swhdh7uzco",
         "date": "2026-09-09",
-        "subjectId": "sub_5pxgr843v20",
+        "subjectId": "sub_a2ezalkuzcl",
         "slotKey": "3:p1",
         "kind": "lecture",
         "status": "cancelled",
@@ -1834,9 +1834,9 @@
         "at": "2026-09-09T09:30:00.000Z"
       },
       {
-        "id": "rec_lh1nxaf3v23",
+        "id": "rec_06z6c6kuzco",
         "date": "2026-09-09",
-        "subjectId": "sub_g7u31813v20",
+        "subjectId": "sub_4coerk9uzcl",
         "slotKey": "3:p2",
         "kind": "lecture",
         "status": "present",
@@ -1844,9 +1844,9 @@
         "at": "2026-09-09T09:30:00.000Z"
       },
       {
-        "id": "rec_x66jwpm3v23",
+        "id": "rec_d4pc8pbuzco",
         "date": "2026-09-09",
-        "subjectId": "sub_l41p0si3v20",
+        "subjectId": "sub_wr1rzysuzcl",
         "slotKey": "3:p4",
         "kind": "lecture",
         "status": "present",
@@ -1854,9 +1854,9 @@
         "at": "2026-09-09T09:30:00.000Z"
       },
       {
-        "id": "rec_ia18gga3v23",
+        "id": "rec_tyo4tw3uzco",
         "date": "2026-09-09",
-        "subjectId": "sub_znwtexy3v20",
+        "subjectId": "sub_a08jrymuzcl",
         "slotKey": "3:p5",
         "kind": "lab",
         "status": "present",
@@ -1864,9 +1864,9 @@
         "at": "2026-09-09T09:30:00.000Z"
       },
       {
-        "id": "rec_33amdsf3v23",
+        "id": "rec_mwqiz33uzco",
         "date": "2026-09-10",
-        "subjectId": "sub_5pxgr843v20",
+        "subjectId": "sub_a2ezalkuzcl",
         "slotKey": "6:p2",
         "kind": "lecture",
         "status": "present",
@@ -1874,9 +1874,9 @@
         "at": "2026-09-10T09:30:00.000Z"
       },
       {
-        "id": "rec_6tk12ck3v23",
+        "id": "rec_jfujdwruzco",
         "date": "2026-09-10",
-        "subjectId": "sub_jpg4zm73v20",
+        "subjectId": "sub_2heqck4uzcl",
         "slotKey": "6:p3",
         "kind": "lecture",
         "status": "present",
@@ -1884,9 +1884,9 @@
         "at": "2026-09-10T09:30:00.000Z"
       },
       {
-        "id": "rec_ircjwg93v23",
+        "id": "rec_vb48qdluzco",
         "date": "2026-09-11",
-        "subjectId": "sub_g7u31813v20",
+        "subjectId": "sub_4coerk9uzcl",
         "slotKey": "5:p1",
         "kind": "lecture",
         "status": "present",
@@ -1894,9 +1894,9 @@
         "at": "2026-09-11T09:30:00.000Z"
       },
       {
-        "id": "rec_u5axhvy3v23",
+        "id": "rec_l28b2tquzco",
         "date": "2026-09-11",
-        "subjectId": "sub_jpg4zm73v20",
+        "subjectId": "sub_2heqck4uzcl",
         "slotKey": "5:p2",
         "kind": "lecture",
         "status": "present",
@@ -1904,9 +1904,9 @@
         "at": "2026-09-11T09:30:00.000Z"
       },
       {
-        "id": "rec_5z3xixv3v23",
+        "id": "rec_9vztktkuzco",
         "date": "2026-09-11",
-        "subjectId": "sub_j9ik8v83v20",
+        "subjectId": "sub_hawx8esuzcl",
         "slotKey": "5:p4",
         "kind": "lecture",
         "status": "present",
@@ -1914,9 +1914,9 @@
         "at": "2026-09-11T09:30:00.000Z"
       },
       {
-        "id": "rec_b1n4l1u3v23",
+        "id": "rec_emcmithuzco",
         "date": "2026-09-11",
-        "subjectId": "sub_3l7fvcl3v20",
+        "subjectId": "sub_7ht74cduzcl",
         "slotKey": "5:p5",
         "kind": "lab",
         "status": "present",
@@ -1924,9 +1924,9 @@
         "at": "2026-09-11T09:30:00.000Z"
       },
       {
-        "id": "rec_o7ayyud3v23",
+        "id": "rec_d7293y7uzco",
         "date": "2026-09-12",
-        "subjectId": "sub_5pxgr843v20",
+        "subjectId": "sub_a2ezalkuzcl",
         "slotKey": "6:p2",
         "kind": "lecture",
         "status": "absent",
@@ -1934,9 +1934,9 @@
         "at": "2026-09-12T09:30:00.000Z"
       },
       {
-        "id": "rec_x4wx4gu3v23",
+        "id": "rec_wvzxndfuzco",
         "date": "2026-09-12",
-        "subjectId": "sub_jpg4zm73v20",
+        "subjectId": "sub_2heqck4uzcl",
         "slotKey": "6:p3",
         "kind": "lecture",
         "status": "cancelled",
@@ -1944,9 +1944,9 @@
         "at": "2026-09-12T09:30:00.000Z"
       },
       {
-        "id": "rec_qbsu83o3v23",
+        "id": "rec_5b2w0reuzco",
         "date": "2026-09-14",
-        "subjectId": "sub_g7u31813v20",
+        "subjectId": "sub_4coerk9uzcl",
         "slotKey": "1:p1",
         "kind": "lecture",
         "status": "present",
@@ -1954,9 +1954,9 @@
         "at": "2026-09-14T09:30:00.000Z"
       },
       {
-        "id": "rec_eefxny63v23",
+        "id": "rec_1t0vsr0uzco",
         "date": "2026-09-14",
-        "subjectId": "sub_5pxgr843v20",
+        "subjectId": "sub_a2ezalkuzcl",
         "slotKey": "1:p2",
         "kind": "lecture",
         "status": "present",
@@ -1964,9 +1964,9 @@
         "at": "2026-09-14T09:30:00.000Z"
       },
       {
-        "id": "rec_6tuoye93v23",
+        "id": "rec_nryuw5yuzco",
         "date": "2026-09-14",
-        "subjectId": "sub_j9ik8v83v20",
+        "subjectId": "sub_hawx8esuzcl",
         "slotKey": "1:p3",
         "kind": "lecture",
         "status": "present",
@@ -1974,9 +1974,9 @@
         "at": "2026-09-14T09:30:00.000Z"
       },
       {
-        "id": "rec_ikqlvo23v23",
+        "id": "rec_fx0zdk5uzco",
         "date": "2026-09-14",
-        "subjectId": "sub_l41p0si3v20",
+        "subjectId": "sub_wr1rzysuzcl",
         "slotKey": "1:p4",
         "kind": "lecture",
         "status": "present",
@@ -1984,9 +1984,9 @@
         "at": "2026-09-14T09:30:00.000Z"
       },
       {
-        "id": "rec_nritkb83v23",
+        "id": "rec_ibkpsgwuzco",
         "date": "2026-09-15",
-        "subjectId": "sub_g7u31813v20",
+        "subjectId": "sub_4coerk9uzcl",
         "slotKey": "2:p1",
         "kind": "lecture",
         "status": "present",
@@ -1994,9 +1994,9 @@
         "at": "2026-09-15T09:30:00.000Z"
       },
       {
-        "id": "rec_869prdi3v23",
+        "id": "rec_x644w2luzco",
         "date": "2026-09-15",
-        "subjectId": "sub_jpg4zm73v20",
+        "subjectId": "sub_2heqck4uzcl",
         "slotKey": "2:p2",
         "kind": "lecture",
         "status": "present",
@@ -2004,9 +2004,9 @@
         "at": "2026-09-15T09:30:00.000Z"
       },
       {
-        "id": "rec_mlzauvj3v23",
+        "id": "rec_naeqvx0uzco",
         "date": "2026-09-15",
-        "subjectId": "sub_j9ik8v83v20",
+        "subjectId": "sub_hawx8esuzcl",
         "slotKey": "2:p3",
         "kind": "lecture",
         "status": "present",
@@ -2014,9 +2014,9 @@
         "at": "2026-09-15T09:30:00.000Z"
       },
       {
-        "id": "rec_dnry8ne3v23",
+        "id": "rec_cv6sh0guzco",
         "date": "2026-09-15",
-        "subjectId": "sub_3l7fvcl3v20",
+        "subjectId": "sub_7ht74cduzcl",
         "slotKey": "2:p5",
         "kind": "lab",
         "status": "present",
@@ -2024,9 +2024,9 @@
         "at": "2026-09-15T09:30:00.000Z"
       },
       {
-        "id": "rec_piwq33x3v23",
+        "id": "rec_8a585rwuzco",
         "date": "2026-09-16",
-        "subjectId": "sub_5pxgr843v20",
+        "subjectId": "sub_a2ezalkuzcl",
         "slotKey": "3:p1",
         "kind": "lecture",
         "status": "present",
@@ -2034,9 +2034,9 @@
         "at": "2026-09-16T09:30:00.000Z"
       },
       {
-        "id": "rec_5e5czdp3v23",
+        "id": "rec_7p5teibuzco",
         "date": "2026-09-16",
-        "subjectId": "sub_g7u31813v20",
+        "subjectId": "sub_4coerk9uzcl",
         "slotKey": "3:p2",
         "kind": "lecture",
         "status": "present",
@@ -2044,9 +2044,9 @@
         "at": "2026-09-16T09:30:00.000Z"
       },
       {
-        "id": "rec_f73nwwm3v23",
+        "id": "rec_onslub7uzco",
         "date": "2026-09-16",
-        "subjectId": "sub_l41p0si3v20",
+        "subjectId": "sub_wr1rzysuzcl",
         "slotKey": "3:p4",
         "kind": "lecture",
         "status": "present",
@@ -2054,9 +2054,9 @@
         "at": "2026-09-16T09:30:00.000Z"
       },
       {
-        "id": "rec_5cnjoxi3v23",
+        "id": "rec_1tlg76wuzco",
         "date": "2026-09-16",
-        "subjectId": "sub_znwtexy3v20",
+        "subjectId": "sub_a08jrymuzcl",
         "slotKey": "3:p5",
         "kind": "lab",
         "status": "present",
@@ -2064,9 +2064,9 @@
         "at": "2026-09-16T09:30:00.000Z"
       },
       {
-        "id": "rec_t2p3hnz3v23",
+        "id": "rec_j5fl74euzco",
         "date": "2026-09-17",
-        "subjectId": "sub_jpg4zm73v20",
+        "subjectId": "sub_2heqck4uzcl",
         "slotKey": "4:p1",
         "kind": "lecture",
         "status": "absent",
@@ -2074,9 +2074,9 @@
         "at": "2026-09-17T09:30:00.000Z"
       },
       {
-        "id": "rec_km54b0h3v23",
+        "id": "rec_99v366quzco",
         "date": "2026-09-17",
-        "subjectId": "sub_j9ik8v83v20",
+        "subjectId": "sub_hawx8esuzcl",
         "slotKey": "4:p2",
         "kind": "lecture",
         "status": "present",
@@ -2084,9 +2084,9 @@
         "at": "2026-09-17T09:30:00.000Z"
       },
       {
-        "id": "rec_1pxz7he3v23",
+        "id": "rec_yleavrouzco",
         "date": "2026-09-17",
-        "subjectId": "sub_5pxgr843v20",
+        "subjectId": "sub_a2ezalkuzcl",
         "slotKey": "4:p3",
         "kind": "lecture",
         "status": "present",
@@ -2094,9 +2094,9 @@
         "at": "2026-09-17T09:30:00.000Z"
       },
       {
-        "id": "rec_97cvqa23v23",
+        "id": "rec_f72gmxsuzco",
         "date": "2026-09-17",
-        "subjectId": "sub_l41p0si3v20",
+        "subjectId": "sub_wr1rzysuzcl",
         "slotKey": "4:p4",
         "kind": "lecture",
         "status": "present",
@@ -2104,9 +2104,9 @@
         "at": "2026-09-17T09:30:00.000Z"
       },
       {
-        "id": "rec_ra16dqa3v23",
+        "id": "rec_99eg0oxuzco",
         "date": "2026-09-26",
-        "subjectId": "sub_5pxgr843v20",
+        "subjectId": "sub_a2ezalkuzcl",
         "slotKey": "6:p2",
         "kind": "lecture",
         "status": "cancelled",
@@ -2114,9 +2114,9 @@
         "at": "2026-09-26T09:30:00.000Z"
       },
       {
-        "id": "rec_ba8wjof3v23",
+        "id": "rec_f6tgijsuzco",
         "date": "2026-09-26",
-        "subjectId": "sub_jpg4zm73v20",
+        "subjectId": "sub_2heqck4uzcl",
         "slotKey": "6:p3",
         "kind": "lecture",
         "status": "leave",
@@ -2124,9 +2124,9 @@
         "at": "2026-09-26T09:30:00.000Z"
       },
       {
-        "id": "rec_kk09oy43v23",
+        "id": "rec_3zdb7ffuzco",
         "date": "2026-09-28",
-        "subjectId": "sub_g7u31813v20",
+        "subjectId": "sub_4coerk9uzcl",
         "slotKey": "1:p1",
         "kind": "lecture",
         "status": "present",
@@ -2134,9 +2134,9 @@
         "at": "2026-09-28T09:30:00.000Z"
       },
       {
-        "id": "rec_pqffvmx3v23",
+        "id": "rec_jqs3d4wuzco",
         "date": "2026-09-28",
-        "subjectId": "sub_5pxgr843v20",
+        "subjectId": "sub_a2ezalkuzcl",
         "slotKey": "1:p2",
         "kind": "lecture",
         "status": "present",
@@ -2144,9 +2144,9 @@
         "at": "2026-09-28T09:30:00.000Z"
       },
       {
-        "id": "rec_7ljm29k3v23",
+        "id": "rec_fvgyb6yuzco",
         "date": "2026-09-28",
-        "subjectId": "sub_j9ik8v83v20",
+        "subjectId": "sub_hawx8esuzcl",
         "slotKey": "1:p3",
         "kind": "lecture",
         "status": "present",
@@ -2154,9 +2154,9 @@
         "at": "2026-09-28T09:30:00.000Z"
       },
       {
-        "id": "rec_sxmbtqr3v23",
+        "id": "rec_lfyhgzbuzco",
         "date": "2026-09-28",
-        "subjectId": "sub_l41p0si3v20",
+        "subjectId": "sub_wr1rzysuzcl",
         "slotKey": "1:p4",
         "kind": "lecture",
         "status": "leave",
@@ -2164,9 +2164,9 @@
         "at": "2026-09-28T09:30:00.000Z"
       },
       {
-        "id": "rec_rd3vek93v23",
+        "id": "rec_py9fwequzco",
         "date": "2026-09-29",
-        "subjectId": "sub_g7u31813v20",
+        "subjectId": "sub_4coerk9uzcl",
         "slotKey": "2:p1",
         "kind": "lecture",
         "status": "absent",
@@ -2174,9 +2174,9 @@
         "at": "2026-09-29T09:30:00.000Z"
       },
       {
-        "id": "rec_ekvcwfn3v23",
+        "id": "rec_vxus4mvuzco",
         "date": "2026-09-29",
-        "subjectId": "sub_jpg4zm73v20",
+        "subjectId": "sub_2heqck4uzcl",
         "slotKey": "2:p2",
         "kind": "lecture",
         "status": "absent",
@@ -2184,9 +2184,9 @@
         "at": "2026-09-29T09:30:00.000Z"
       },
       {
-        "id": "rec_08z2uhs3v23",
+        "id": "rec_c4pcr53uzco",
         "date": "2026-09-29",
-        "subjectId": "sub_j9ik8v83v20",
+        "subjectId": "sub_hawx8esuzcl",
         "slotKey": "2:p3",
         "kind": "lecture",
         "status": "present",
@@ -2194,9 +2194,9 @@
         "at": "2026-09-29T09:30:00.000Z"
       },
       {
-        "id": "rec_sczb4tm3v23",
+        "id": "rec_1gus7iyuzco",
         "date": "2026-09-29",
-        "subjectId": "sub_3l7fvcl3v20",
+        "subjectId": "sub_7ht74cduzcl",
         "slotKey": "2:p5",
         "kind": "lab",
         "status": "present",
@@ -2204,9 +2204,9 @@
         "at": "2026-09-29T09:30:00.000Z"
       },
       {
-        "id": "rec_6im1ip13v23",
+        "id": "rec_6o98vowuzco",
         "date": "2026-09-30",
-        "subjectId": "sub_5pxgr843v20",
+        "subjectId": "sub_a2ezalkuzcl",
         "slotKey": "3:p1",
         "kind": "lecture",
         "status": "present",
@@ -2214,9 +2214,9 @@
         "at": "2026-09-30T09:30:00.000Z"
       },
       {
-        "id": "rec_e9jbybv3v23",
+        "id": "rec_zdt9xxyuzco",
         "date": "2026-09-30",
-        "subjectId": "sub_g7u31813v20",
+        "subjectId": "sub_4coerk9uzcl",
         "slotKey": "3:p2",
         "kind": "lecture",
         "status": "present",
@@ -2224,9 +2224,9 @@
         "at": "2026-09-30T09:30:00.000Z"
       },
       {
-        "id": "rec_lq0x9tf3v23",
+        "id": "rec_54rigo6uzco",
         "date": "2026-09-30",
-        "subjectId": "sub_l41p0si3v20",
+        "subjectId": "sub_wr1rzysuzcl",
         "slotKey": "3:p4",
         "kind": "lecture",
         "status": "present",
@@ -2234,9 +2234,9 @@
         "at": "2026-09-30T09:30:00.000Z"
       },
       {
-        "id": "rec_ucwwz4q3v23",
+        "id": "rec_nv1ldqvuzco",
         "date": "2026-09-30",
-        "subjectId": "sub_znwtexy3v20",
+        "subjectId": "sub_a08jrymuzcl",
         "slotKey": "3:p5",
         "kind": "lab",
         "status": "leave",
@@ -2244,9 +2244,9 @@
         "at": "2026-09-30T09:30:00.000Z"
       },
       {
-        "id": "rec_cd7je913v23",
+        "id": "rec_pfdoojluzco",
         "date": "2026-10-01",
-        "subjectId": "sub_jpg4zm73v20",
+        "subjectId": "sub_2heqck4uzcl",
         "slotKey": "4:p1",
         "kind": "lecture",
         "status": "absent",
@@ -2254,9 +2254,9 @@
         "at": "2026-10-01T09:30:00.000Z"
       },
       {
-        "id": "rec_9g3zpa43v23",
+        "id": "rec_qx51qvcuzco",
         "date": "2026-10-01",
-        "subjectId": "sub_j9ik8v83v20",
+        "subjectId": "sub_hawx8esuzcl",
         "slotKey": "4:p2",
         "kind": "lecture",
         "status": "present",
@@ -2264,9 +2264,9 @@
         "at": "2026-10-01T09:30:00.000Z"
       },
       {
-        "id": "rec_84de04n3v23",
+        "id": "rec_vup5y0euzco",
         "date": "2026-10-01",
-        "subjectId": "sub_5pxgr843v20",
+        "subjectId": "sub_a2ezalkuzcl",
         "slotKey": "4:p3",
         "kind": "lecture",
         "status": "present",
@@ -2274,9 +2274,9 @@
         "at": "2026-10-01T09:30:00.000Z"
       },
       {
-        "id": "rec_m73mnd23v23",
+        "id": "rec_sodb5t3uzco",
         "date": "2026-10-01",
-        "subjectId": "sub_l41p0si3v20",
+        "subjectId": "sub_wr1rzysuzcl",
         "slotKey": "4:p4",
         "kind": "lecture",
         "status": "present",
@@ -2284,9 +2284,9 @@
         "at": "2026-10-01T09:30:00.000Z"
       },
       {
-        "id": "rec_hvnwmss3v23",
+        "id": "rec_1cw238yuzco",
         "date": "2026-10-03",
-        "subjectId": "sub_5pxgr843v20",
+        "subjectId": "sub_a2ezalkuzcl",
         "slotKey": "6:p2",
         "kind": "lecture",
         "status": "absent",
@@ -2294,9 +2294,9 @@
         "at": "2026-10-03T09:30:00.000Z"
       },
       {
-        "id": "rec_8t0sz0o3v23",
+        "id": "rec_c352djduzco",
         "date": "2026-10-03",
-        "subjectId": "sub_jpg4zm73v20",
+        "subjectId": "sub_2heqck4uzcl",
         "slotKey": "6:p3",
         "kind": "lecture",
         "status": "present",
@@ -2304,9 +2304,9 @@
         "at": "2026-10-03T09:30:00.000Z"
       },
       {
-        "id": "rec_lhdxngo3v23",
+        "id": "rec_m8zu6txuzco",
         "date": "2026-10-05",
-        "subjectId": "sub_g7u31813v20",
+        "subjectId": "sub_4coerk9uzcl",
         "slotKey": "1:p1",
         "kind": "lecture",
         "status": "present",
@@ -2314,9 +2314,9 @@
         "at": "2026-10-05T09:30:00.000Z"
       },
       {
-        "id": "rec_0n2knga3v23",
+        "id": "rec_ggrn7qduzco",
         "date": "2026-10-05",
-        "subjectId": "sub_5pxgr843v20",
+        "subjectId": "sub_a2ezalkuzcl",
         "slotKey": "1:p2",
         "kind": "lecture",
         "status": "absent",
@@ -2324,9 +2324,9 @@
         "at": "2026-10-05T09:30:00.000Z"
       },
       {
-        "id": "rec_v0ygje83v23",
+        "id": "rec_8iwtl8quzco",
         "date": "2026-10-05",
-        "subjectId": "sub_j9ik8v83v20",
+        "subjectId": "sub_hawx8esuzcl",
         "slotKey": "1:p3",
         "kind": "lecture",
         "status": "present",
@@ -2334,9 +2334,9 @@
         "at": "2026-10-05T09:30:00.000Z"
       },
       {
-        "id": "rec_fdzxqim3v23",
+        "id": "rec_15jbrlzuzco",
         "date": "2026-10-05",
-        "subjectId": "sub_l41p0si3v20",
+        "subjectId": "sub_wr1rzysuzcl",
         "slotKey": "1:p4",
         "kind": "lecture",
         "status": "present",
@@ -2344,9 +2344,9 @@
         "at": "2026-10-05T09:30:00.000Z"
       },
       {
-        "id": "rec_x7k1upf3v23",
+        "id": "rec_83coad3uzco",
         "date": "2026-10-06",
-        "subjectId": "sub_g7u31813v20",
+        "subjectId": "sub_4coerk9uzcl",
         "slotKey": "2:p1",
         "kind": "lecture",
         "status": "present",
@@ -2354,9 +2354,9 @@
         "at": "2026-10-06T09:30:00.000Z"
       },
       {
-        "id": "rec_gqtvd633v23",
+        "id": "rec_kxg3nx7uzco",
         "date": "2026-10-06",
-        "subjectId": "sub_jpg4zm73v20",
+        "subjectId": "sub_2heqck4uzcl",
         "slotKey": "2:p2",
         "kind": "lecture",
         "status": "cancelled",
@@ -2364,9 +2364,9 @@
         "at": "2026-10-06T09:30:00.000Z"
       },
       {
-        "id": "rec_snybwda3v23",
+        "id": "rec_ngxanr7uzco",
         "date": "2026-10-06",
-        "subjectId": "sub_j9ik8v83v20",
+        "subjectId": "sub_hawx8esuzcl",
         "slotKey": "2:p3",
         "kind": "lecture",
         "status": "present",
@@ -2374,9 +2374,9 @@
         "at": "2026-10-06T09:30:00.000Z"
       },
       {
-        "id": "rec_9c6oesg3v23",
+        "id": "rec_iey46r1uzco",
         "date": "2026-10-06",
-        "subjectId": "sub_3l7fvcl3v20",
+        "subjectId": "sub_7ht74cduzcl",
         "slotKey": "2:p5",
         "kind": "lab",
         "status": "present",
@@ -2384,9 +2384,9 @@
         "at": "2026-10-06T09:30:00.000Z"
       },
       {
-        "id": "rec_f2agux43v23",
+        "id": "rec_j73rjiguzco",
         "date": "2026-10-07",
-        "subjectId": "sub_5pxgr843v20",
+        "subjectId": "sub_a2ezalkuzcl",
         "slotKey": "3:p1",
         "kind": "lecture",
         "status": "present",
@@ -2394,9 +2394,9 @@
         "at": "2026-10-07T09:30:00.000Z"
       },
       {
-        "id": "rec_2painro3v23",
+        "id": "rec_43sw2cnuzco",
         "date": "2026-10-07",
-        "subjectId": "sub_g7u31813v20",
+        "subjectId": "sub_4coerk9uzcl",
         "slotKey": "3:p2",
         "kind": "lecture",
         "status": "present",
@@ -2404,9 +2404,9 @@
         "at": "2026-10-07T09:30:00.000Z"
       },
       {
-        "id": "rec_0temokj3v23",
+        "id": "rec_rtqyci3uzco",
         "date": "2026-10-07",
-        "subjectId": "sub_l41p0si3v20",
+        "subjectId": "sub_wr1rzysuzcl",
         "slotKey": "3:p4",
         "kind": "lecture",
         "status": "present",
@@ -2414,9 +2414,9 @@
         "at": "2026-10-07T09:30:00.000Z"
       },
       {
-        "id": "rec_6xnfjwe3v23",
+        "id": "rec_750zabsuzco",
         "date": "2026-10-07",
-        "subjectId": "sub_znwtexy3v20",
+        "subjectId": "sub_a08jrymuzcl",
         "slotKey": "3:p5",
         "kind": "lab",
         "status": "present",
@@ -2424,9 +2424,9 @@
         "at": "2026-10-07T09:30:00.000Z"
       },
       {
-        "id": "rec_yj7zlq93v23",
+        "id": "rec_wx3vxfquzco",
         "date": "2026-10-08",
-        "subjectId": "sub_jpg4zm73v20",
+        "subjectId": "sub_2heqck4uzcl",
         "slotKey": "4:p1",
         "kind": "lecture",
         "status": "present",
@@ -2434,9 +2434,9 @@
         "at": "2026-10-08T09:30:00.000Z"
       },
       {
-        "id": "rec_nj3cwbx3v23",
+        "id": "rec_dk4luruuzco",
         "date": "2026-10-08",
-        "subjectId": "sub_j9ik8v83v20",
+        "subjectId": "sub_hawx8esuzcl",
         "slotKey": "4:p2",
         "kind": "lecture",
         "status": "present",
@@ -2444,9 +2444,9 @@
         "at": "2026-10-08T09:30:00.000Z"
       },
       {
-        "id": "rec_hi8p2tr3v23",
+        "id": "rec_df8cbiouzco",
         "date": "2026-10-08",
-        "subjectId": "sub_5pxgr843v20",
+        "subjectId": "sub_a2ezalkuzcl",
         "slotKey": "4:p3",
         "kind": "lecture",
         "status": "present",
@@ -2454,9 +2454,9 @@
         "at": "2026-10-08T09:30:00.000Z"
       },
       {
-        "id": "rec_hs5vh253v23",
+        "id": "rec_b11rgsfuzco",
         "date": "2026-10-08",
-        "subjectId": "sub_l41p0si3v20",
+        "subjectId": "sub_wr1rzysuzcl",
         "slotKey": "4:p4",
         "kind": "lecture",
         "status": "present",
@@ -2464,9 +2464,9 @@
         "at": "2026-10-08T09:30:00.000Z"
       },
       {
-        "id": "rec_q879wsw3v23",
+        "id": "rec_ttmupshuzco",
         "date": "2026-10-09",
-        "subjectId": "sub_g7u31813v20",
+        "subjectId": "sub_4coerk9uzcl",
         "slotKey": "5:p1",
         "kind": "lecture",
         "status": "present",
@@ -2474,9 +2474,9 @@
         "at": "2026-10-09T09:30:00.000Z"
       },
       {
-        "id": "rec_t0gobvh3v23",
+        "id": "rec_d9jq75juzco",
         "date": "2026-10-09",
-        "subjectId": "sub_jpg4zm73v20",
+        "subjectId": "sub_2heqck4uzcl",
         "slotKey": "5:p2",
         "kind": "lecture",
         "status": "present",
@@ -2484,9 +2484,9 @@
         "at": "2026-10-09T09:30:00.000Z"
       },
       {
-        "id": "rec_pajvc2d3v23",
+        "id": "rec_kl9ocovuzco",
         "date": "2026-10-09",
-        "subjectId": "sub_j9ik8v83v20",
+        "subjectId": "sub_hawx8esuzcl",
         "slotKey": "5:p4",
         "kind": "lecture",
         "status": "present",
@@ -2494,9 +2494,9 @@
         "at": "2026-10-09T09:30:00.000Z"
       },
       {
-        "id": "rec_molg7p23v23",
+        "id": "rec_vz4ua6puzco",
         "date": "2026-10-09",
-        "subjectId": "sub_3l7fvcl3v20",
+        "subjectId": "sub_7ht74cduzcl",
         "slotKey": "5:p5",
         "kind": "lab",
         "status": "present",
@@ -2504,9 +2504,9 @@
         "at": "2026-10-09T09:30:00.000Z"
       },
       {
-        "id": "rec_ycoton93v23",
+        "id": "rec_30ud6etuzco",
         "date": "2026-10-10",
-        "subjectId": "sub_5pxgr843v20",
+        "subjectId": "sub_a2ezalkuzcl",
         "slotKey": "6:p2",
         "kind": "lecture",
         "status": "absent",
@@ -2514,9 +2514,9 @@
         "at": "2026-10-10T09:30:00.000Z"
       },
       {
-        "id": "rec_ubppahl3v23",
+        "id": "rec_nv5ibmquzco",
         "date": "2026-10-10",
-        "subjectId": "sub_jpg4zm73v20",
+        "subjectId": "sub_2heqck4uzcl",
         "slotKey": "6:p3",
         "kind": "lecture",
         "status": "present",
@@ -2524,9 +2524,9 @@
         "at": "2026-10-10T09:30:00.000Z"
       },
       {
-        "id": "rec_j5u83bi3v23",
+        "id": "rec_6h1p5zluzco",
         "date": "2026-10-12",
-        "subjectId": "sub_g7u31813v20",
+        "subjectId": "sub_4coerk9uzcl",
         "slotKey": "1:p1",
         "kind": "lecture",
         "status": "present",
@@ -2534,9 +2534,9 @@
         "at": "2026-10-12T09:30:00.000Z"
       },
       {
-        "id": "rec_vjgfh893v23",
+        "id": "rec_2gk5d8xuzco",
         "date": "2026-10-12",
-        "subjectId": "sub_5pxgr843v20",
+        "subjectId": "sub_a2ezalkuzcl",
         "slotKey": "1:p2",
         "kind": "lecture",
         "status": "present",
@@ -2544,9 +2544,9 @@
         "at": "2026-10-12T09:30:00.000Z"
       },
       {
-        "id": "rec_ruav88t3v23",
+        "id": "rec_atefhl7uzco",
         "date": "2026-10-12",
-        "subjectId": "sub_j9ik8v83v20",
+        "subjectId": "sub_hawx8esuzcl",
         "slotKey": "1:p3",
         "kind": "lecture",
         "status": "present",
@@ -2554,9 +2554,9 @@
         "at": "2026-10-12T09:30:00.000Z"
       },
       {
-        "id": "rec_nr9dgvi3v23",
+        "id": "rec_a3tmmpquzco",
         "date": "2026-10-12",
-        "subjectId": "sub_l41p0si3v20",
+        "subjectId": "sub_wr1rzysuzcl",
         "slotKey": "1:p4",
         "kind": "lecture",
         "status": "present",
@@ -2564,9 +2564,9 @@
         "at": "2026-10-12T09:30:00.000Z"
       },
       {
-        "id": "rec_dmsumnk3v23",
+        "id": "rec_z7wjx4iuzco",
         "date": "2026-10-13",
-        "subjectId": "sub_g7u31813v20",
+        "subjectId": "sub_4coerk9uzcl",
         "slotKey": "2:p1",
         "kind": "lecture",
         "status": "present",
@@ -2574,9 +2574,9 @@
         "at": "2026-10-13T09:30:00.000Z"
       },
       {
-        "id": "rec_4030ks73v23",
+        "id": "rec_24h0pzruzco",
         "date": "2026-10-13",
-        "subjectId": "sub_jpg4zm73v20",
+        "subjectId": "sub_2heqck4uzcl",
         "slotKey": "2:p2",
         "kind": "lecture",
         "status": "present",
@@ -2584,9 +2584,9 @@
         "at": "2026-10-13T09:30:00.000Z"
       },
       {
-        "id": "rec_b9vjprq3v23",
+        "id": "rec_jy15nucuzco",
         "date": "2026-10-13",
-        "subjectId": "sub_j9ik8v83v20",
+        "subjectId": "sub_hawx8esuzcl",
         "slotKey": "2:p3",
         "kind": "lecture",
         "status": "present",
@@ -2594,9 +2594,9 @@
         "at": "2026-10-13T09:30:00.000Z"
       },
       {
-        "id": "rec_780rzab3v23",
+        "id": "rec_nk2joeyuzco",
         "date": "2026-10-13",
-        "subjectId": "sub_3l7fvcl3v20",
+        "subjectId": "sub_7ht74cduzcl",
         "slotKey": "2:p5",
         "kind": "lab",
         "status": "present",
@@ -2604,28 +2604,849 @@
         "at": "2026-10-13T09:30:00.000Z"
       },
       {
-        "id": "rec_7hk13303v23",
-        "date": "2026-10-08",
-        "subjectId": "sub_g7u31813v20",
+        "id": "rec_3pi56mmuzco",
+        "date": "2026-10-14",
+        "subjectId": "sub_a2ezalkuzcl",
+        "slotKey": "6:p2",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-10-14T09:30:00.000Z"
+      },
+      {
+        "id": "rec_4hiat39uzco",
+        "date": "2026-10-14",
+        "subjectId": "sub_2heqck4uzcl",
+        "slotKey": "6:p3",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-10-14T09:30:00.000Z"
+      },
+      {
+        "id": "rec_2b57r2yuzco",
+        "date": "2026-10-15",
+        "subjectId": "sub_2heqck4uzcl",
+        "slotKey": "4:p1",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-10-15T09:30:00.000Z"
+      },
+      {
+        "id": "rec_vbgv0kruzco",
+        "date": "2026-10-15",
+        "subjectId": "sub_hawx8esuzcl",
+        "slotKey": "4:p2",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-10-15T09:30:00.000Z"
+      },
+      {
+        "id": "rec_rp89vxouzco",
+        "date": "2026-10-15",
+        "subjectId": "sub_a2ezalkuzcl",
+        "slotKey": "4:p3",
+        "kind": "lecture",
+        "status": "absent",
+        "note": "",
+        "at": "2026-10-15T09:30:00.000Z"
+      },
+      {
+        "id": "rec_j5nelfxuzco",
+        "date": "2026-10-15",
+        "subjectId": "sub_wr1rzysuzcl",
+        "slotKey": "4:p4",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-10-15T09:30:00.000Z"
+      },
+      {
+        "id": "rec_k51r6dzuzco",
+        "date": "2026-10-16",
+        "subjectId": "sub_4coerk9uzcl",
+        "slotKey": "5:p1",
+        "kind": "lecture",
+        "status": "absent",
+        "note": "",
+        "at": "2026-10-16T09:30:00.000Z"
+      },
+      {
+        "id": "rec_3yw93gsuzco",
+        "date": "2026-10-16",
+        "subjectId": "sub_2heqck4uzcl",
+        "slotKey": "5:p2",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-10-16T09:30:00.000Z"
+      },
+      {
+        "id": "rec_iig0z3fuzco",
+        "date": "2026-10-16",
+        "subjectId": "sub_hawx8esuzcl",
+        "slotKey": "5:p4",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-10-16T09:30:00.000Z"
+      },
+      {
+        "id": "rec_3xnld57uzco",
+        "date": "2026-10-16",
+        "subjectId": "sub_7ht74cduzcl",
+        "slotKey": "5:p5",
+        "kind": "lab",
+        "status": "present",
+        "note": "",
+        "at": "2026-10-16T09:30:00.000Z"
+      },
+      {
+        "id": "rec_1865h8uuzco",
+        "date": "2026-10-17",
+        "subjectId": "sub_a2ezalkuzcl",
+        "slotKey": "6:p2",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-10-17T09:30:00.000Z"
+      },
+      {
+        "id": "rec_viswkaouzco",
+        "date": "2026-10-17",
+        "subjectId": "sub_2heqck4uzcl",
+        "slotKey": "6:p3",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-10-17T09:30:00.000Z"
+      },
+      {
+        "id": "rec_zm37vt2uzco",
+        "date": "2026-10-19",
+        "subjectId": "sub_4coerk9uzcl",
+        "slotKey": "1:p1",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-10-19T09:30:00.000Z"
+      },
+      {
+        "id": "rec_4j3f1qsuzco",
+        "date": "2026-10-19",
+        "subjectId": "sub_a2ezalkuzcl",
+        "slotKey": "1:p2",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-10-19T09:30:00.000Z"
+      },
+      {
+        "id": "rec_2u3xoz0uzco",
+        "date": "2026-10-19",
+        "subjectId": "sub_hawx8esuzcl",
+        "slotKey": "1:p3",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-10-19T09:30:00.000Z"
+      },
+      {
+        "id": "rec_blb7mvauzco",
+        "date": "2026-10-19",
+        "subjectId": "sub_wr1rzysuzcl",
+        "slotKey": "1:p4",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-10-19T09:30:00.000Z"
+      },
+      {
+        "id": "rec_z278qt0uzco",
+        "date": "2026-10-21",
+        "subjectId": "sub_a2ezalkuzcl",
+        "slotKey": "3:p1",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-10-21T09:30:00.000Z"
+      },
+      {
+        "id": "rec_tvee1i5uzco",
+        "date": "2026-10-21",
+        "subjectId": "sub_4coerk9uzcl",
+        "slotKey": "3:p2",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-10-21T09:30:00.000Z"
+      },
+      {
+        "id": "rec_nfs0a75uzco",
+        "date": "2026-10-21",
+        "subjectId": "sub_wr1rzysuzcl",
+        "slotKey": "3:p4",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-10-21T09:30:00.000Z"
+      },
+      {
+        "id": "rec_9gnks7nuzco",
+        "date": "2026-10-21",
+        "subjectId": "sub_a08jrymuzcl",
+        "slotKey": "3:p5",
+        "kind": "lab",
+        "status": "present",
+        "note": "",
+        "at": "2026-10-21T09:30:00.000Z"
+      },
+      {
+        "id": "rec_xhc7acluzco",
+        "date": "2026-10-22",
+        "subjectId": "sub_2heqck4uzcl",
+        "slotKey": "4:p1",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-10-22T09:30:00.000Z"
+      },
+      {
+        "id": "rec_4u5uw22uzco",
+        "date": "2026-10-22",
+        "subjectId": "sub_hawx8esuzcl",
+        "slotKey": "4:p2",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-10-22T09:30:00.000Z"
+      },
+      {
+        "id": "rec_zsfdkj5uzco",
+        "date": "2026-10-22",
+        "subjectId": "sub_a2ezalkuzcl",
+        "slotKey": "4:p3",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-10-22T09:30:00.000Z"
+      },
+      {
+        "id": "rec_2dvch8xuzco",
+        "date": "2026-10-22",
+        "subjectId": "sub_wr1rzysuzcl",
+        "slotKey": "4:p4",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-10-22T09:30:00.000Z"
+      },
+      {
+        "id": "rec_w04n3z4uzco",
+        "date": "2026-10-23",
+        "subjectId": "sub_4coerk9uzcl",
+        "slotKey": "5:p1",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-10-23T09:30:00.000Z"
+      },
+      {
+        "id": "rec_e3wl4yauzco",
+        "date": "2026-10-23",
+        "subjectId": "sub_2heqck4uzcl",
+        "slotKey": "5:p2",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-10-23T09:30:00.000Z"
+      },
+      {
+        "id": "rec_t2fz9v9uzco",
+        "date": "2026-10-23",
+        "subjectId": "sub_hawx8esuzcl",
+        "slotKey": "5:p4",
+        "kind": "lecture",
+        "status": "absent",
+        "note": "",
+        "at": "2026-10-23T09:30:00.000Z"
+      },
+      {
+        "id": "rec_hnz2l8iuzco",
+        "date": "2026-10-23",
+        "subjectId": "sub_7ht74cduzcl",
+        "slotKey": "5:p5",
+        "kind": "lab",
+        "status": "present",
+        "note": "",
+        "at": "2026-10-23T09:30:00.000Z"
+      },
+      {
+        "id": "rec_nj7csqyuzco",
+        "date": "2026-10-24",
+        "subjectId": "sub_a2ezalkuzcl",
+        "slotKey": "6:p2",
+        "kind": "lecture",
+        "status": "absent",
+        "note": "",
+        "at": "2026-10-24T09:30:00.000Z"
+      },
+      {
+        "id": "rec_au6pv5ouzco",
+        "date": "2026-10-24",
+        "subjectId": "sub_2heqck4uzcl",
+        "slotKey": "6:p3",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-10-24T09:30:00.000Z"
+      },
+      {
+        "id": "rec_rif3r99uzco",
+        "date": "2026-10-26",
+        "subjectId": "sub_4coerk9uzcl",
+        "slotKey": "1:p1",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-10-26T09:30:00.000Z"
+      },
+      {
+        "id": "rec_t34dnoguzco",
+        "date": "2026-10-26",
+        "subjectId": "sub_a2ezalkuzcl",
+        "slotKey": "1:p2",
+        "kind": "lecture",
+        "status": "absent",
+        "note": "",
+        "at": "2026-10-26T09:30:00.000Z"
+      },
+      {
+        "id": "rec_za0mm3tuzco",
+        "date": "2026-10-26",
+        "subjectId": "sub_hawx8esuzcl",
+        "slotKey": "1:p3",
+        "kind": "lecture",
+        "status": "leave",
+        "note": "",
+        "at": "2026-10-26T09:30:00.000Z"
+      },
+      {
+        "id": "rec_hu5viyjuzco",
+        "date": "2026-10-26",
+        "subjectId": "sub_wr1rzysuzcl",
+        "slotKey": "1:p4",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-10-26T09:30:00.000Z"
+      },
+      {
+        "id": "rec_9osp73yuzco",
+        "date": "2026-10-27",
+        "subjectId": "sub_4coerk9uzcl",
+        "slotKey": "2:p1",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-10-27T09:30:00.000Z"
+      },
+      {
+        "id": "rec_roquyypuzco",
+        "date": "2026-10-27",
+        "subjectId": "sub_2heqck4uzcl",
+        "slotKey": "2:p2",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-10-27T09:30:00.000Z"
+      },
+      {
+        "id": "rec_dcb6gh6uzco",
+        "date": "2026-10-27",
+        "subjectId": "sub_hawx8esuzcl",
+        "slotKey": "2:p3",
+        "kind": "lecture",
+        "status": "cancelled",
+        "note": "",
+        "at": "2026-10-27T09:30:00.000Z"
+      },
+      {
+        "id": "rec_asq4z9quzco",
+        "date": "2026-10-27",
+        "subjectId": "sub_7ht74cduzcl",
+        "slotKey": "2:p5",
+        "kind": "lab",
+        "status": "present",
+        "note": "",
+        "at": "2026-10-27T09:30:00.000Z"
+      },
+      {
+        "id": "rec_4bidx9xuzco",
+        "date": "2026-10-28",
+        "subjectId": "sub_a2ezalkuzcl",
+        "slotKey": "3:p1",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-10-28T09:30:00.000Z"
+      },
+      {
+        "id": "rec_r0g3yv6uzco",
+        "date": "2026-10-28",
+        "subjectId": "sub_4coerk9uzcl",
+        "slotKey": "3:p2",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-10-28T09:30:00.000Z"
+      },
+      {
+        "id": "rec_43sxeg9uzco",
+        "date": "2026-10-28",
+        "subjectId": "sub_wr1rzysuzcl",
+        "slotKey": "3:p4",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-10-28T09:30:00.000Z"
+      },
+      {
+        "id": "rec_zlqjz6muzco",
+        "date": "2026-10-28",
+        "subjectId": "sub_a08jrymuzcl",
+        "slotKey": "3:p5",
+        "kind": "lab",
+        "status": "leave",
+        "note": "",
+        "at": "2026-10-28T09:30:00.000Z"
+      },
+      {
+        "id": "rec_jpgoizduzco",
+        "date": "2026-10-29",
+        "subjectId": "sub_2heqck4uzcl",
+        "slotKey": "4:p1",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-10-29T09:30:00.000Z"
+      },
+      {
+        "id": "rec_68rg0ituzco",
+        "date": "2026-10-29",
+        "subjectId": "sub_hawx8esuzcl",
+        "slotKey": "4:p2",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-10-29T09:30:00.000Z"
+      },
+      {
+        "id": "rec_bxggc9huzco",
+        "date": "2026-10-29",
+        "subjectId": "sub_a2ezalkuzcl",
+        "slotKey": "4:p3",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-10-29T09:30:00.000Z"
+      },
+      {
+        "id": "rec_gs07i6duzco",
+        "date": "2026-10-29",
+        "subjectId": "sub_wr1rzysuzcl",
+        "slotKey": "4:p4",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-10-29T09:30:00.000Z"
+      },
+      {
+        "id": "rec_df1crmluzco",
+        "date": "2026-10-30",
+        "subjectId": "sub_4coerk9uzcl",
+        "slotKey": "5:p1",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-10-30T09:30:00.000Z"
+      },
+      {
+        "id": "rec_ysmmkrzuzco",
+        "date": "2026-10-30",
+        "subjectId": "sub_2heqck4uzcl",
+        "slotKey": "5:p2",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-10-30T09:30:00.000Z"
+      },
+      {
+        "id": "rec_g09lprhuzco",
+        "date": "2026-10-30",
+        "subjectId": "sub_hawx8esuzcl",
+        "slotKey": "5:p4",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-10-30T09:30:00.000Z"
+      },
+      {
+        "id": "rec_z4115yzuzco",
+        "date": "2026-10-30",
+        "subjectId": "sub_7ht74cduzcl",
+        "slotKey": "5:p5",
+        "kind": "lab",
+        "status": "present",
+        "note": "",
+        "at": "2026-10-30T09:30:00.000Z"
+      },
+      {
+        "id": "rec_837asqruzco",
+        "date": "2026-10-31",
+        "subjectId": "sub_a2ezalkuzcl",
+        "slotKey": "6:p2",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-10-31T09:30:00.000Z"
+      },
+      {
+        "id": "rec_5cur2w4uzco",
+        "date": "2026-10-31",
+        "subjectId": "sub_2heqck4uzcl",
+        "slotKey": "6:p3",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-10-31T09:30:00.000Z"
+      },
+      {
+        "id": "rec_8fw3u2duzco",
+        "date": "2026-11-02",
+        "subjectId": "sub_4coerk9uzcl",
+        "slotKey": "1:p1",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-11-02T09:30:00.000Z"
+      },
+      {
+        "id": "rec_bmhrs40uzco",
+        "date": "2026-11-02",
+        "subjectId": "sub_a2ezalkuzcl",
+        "slotKey": "1:p2",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-11-02T09:30:00.000Z"
+      },
+      {
+        "id": "rec_8oac56fuzco",
+        "date": "2026-11-02",
+        "subjectId": "sub_hawx8esuzcl",
+        "slotKey": "1:p3",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-11-02T09:30:00.000Z"
+      },
+      {
+        "id": "rec_6xiwm0quzco",
+        "date": "2026-11-02",
+        "subjectId": "sub_wr1rzysuzcl",
+        "slotKey": "1:p4",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-11-02T09:30:00.000Z"
+      },
+      {
+        "id": "rec_y3guf8yuzco",
+        "date": "2026-11-03",
+        "subjectId": "sub_4coerk9uzcl",
+        "slotKey": "2:p1",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-11-03T09:30:00.000Z"
+      },
+      {
+        "id": "rec_7y3adubuzco",
+        "date": "2026-11-03",
+        "subjectId": "sub_2heqck4uzcl",
+        "slotKey": "2:p2",
+        "kind": "lecture",
+        "status": "cancelled",
+        "note": "",
+        "at": "2026-11-03T09:30:00.000Z"
+      },
+      {
+        "id": "rec_g23irl6uzco",
+        "date": "2026-11-03",
+        "subjectId": "sub_hawx8esuzcl",
+        "slotKey": "2:p3",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-11-03T09:30:00.000Z"
+      },
+      {
+        "id": "rec_ddj4ontuzco",
+        "date": "2026-11-03",
+        "subjectId": "sub_7ht74cduzcl",
+        "slotKey": "2:p5",
+        "kind": "lab",
+        "status": "present",
+        "note": "",
+        "at": "2026-11-03T09:30:00.000Z"
+      },
+      {
+        "id": "rec_vpcew8yuzco",
+        "date": "2026-11-04",
+        "subjectId": "sub_a2ezalkuzcl",
+        "slotKey": "3:p1",
+        "kind": "lecture",
+        "status": "absent",
+        "note": "",
+        "at": "2026-11-04T09:30:00.000Z"
+      },
+      {
+        "id": "rec_150zwwfuzco",
+        "date": "2026-11-04",
+        "subjectId": "sub_4coerk9uzcl",
+        "slotKey": "3:p2",
+        "kind": "lecture",
+        "status": "absent",
+        "note": "",
+        "at": "2026-11-04T09:30:00.000Z"
+      },
+      {
+        "id": "rec_ncylbgruzco",
+        "date": "2026-11-04",
+        "subjectId": "sub_wr1rzysuzcl",
+        "slotKey": "3:p4",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-11-04T09:30:00.000Z"
+      },
+      {
+        "id": "rec_a7uqokuuzco",
+        "date": "2026-11-04",
+        "subjectId": "sub_a08jrymuzcl",
+        "slotKey": "3:p5",
+        "kind": "lab",
+        "status": "present",
+        "note": "",
+        "at": "2026-11-04T09:30:00.000Z"
+      },
+      {
+        "id": "rec_x7mshqruzco",
+        "date": "2026-11-05",
+        "subjectId": "sub_2heqck4uzcl",
+        "slotKey": "4:p1",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-11-05T09:30:00.000Z"
+      },
+      {
+        "id": "rec_9fn48u6uzco",
+        "date": "2026-11-05",
+        "subjectId": "sub_hawx8esuzcl",
+        "slotKey": "4:p2",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-11-05T09:30:00.000Z"
+      },
+      {
+        "id": "rec_lp7ydhhuzco",
+        "date": "2026-11-05",
+        "subjectId": "sub_a2ezalkuzcl",
+        "slotKey": "4:p3",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-11-05T09:30:00.000Z"
+      },
+      {
+        "id": "rec_5q4vaweuzco",
+        "date": "2026-11-05",
+        "subjectId": "sub_wr1rzysuzcl",
+        "slotKey": "4:p4",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-11-05T09:30:00.000Z"
+      },
+      {
+        "id": "rec_kptn0mmuzco",
+        "date": "2026-11-06",
+        "subjectId": "sub_4coerk9uzcl",
+        "slotKey": "5:p1",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-11-06T09:30:00.000Z"
+      },
+      {
+        "id": "rec_w475q1guzco",
+        "date": "2026-11-06",
+        "subjectId": "sub_2heqck4uzcl",
+        "slotKey": "5:p2",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-11-06T09:30:00.000Z"
+      },
+      {
+        "id": "rec_i00bt14uzco",
+        "date": "2026-11-06",
+        "subjectId": "sub_hawx8esuzcl",
+        "slotKey": "5:p4",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-11-06T09:30:00.000Z"
+      },
+      {
+        "id": "rec_nfui0zuuzco",
+        "date": "2026-11-06",
+        "subjectId": "sub_7ht74cduzcl",
+        "slotKey": "5:p5",
+        "kind": "lab",
+        "status": "present",
+        "note": "",
+        "at": "2026-11-06T09:30:00.000Z"
+      },
+      {
+        "id": "rec_h7l2jd4uzco",
+        "date": "2026-11-07",
+        "subjectId": "sub_a2ezalkuzcl",
+        "slotKey": "6:p2",
+        "kind": "lecture",
+        "status": "absent",
+        "note": "",
+        "at": "2026-11-07T09:30:00.000Z"
+      },
+      {
+        "id": "rec_ddwjwzguzco",
+        "date": "2026-11-07",
+        "subjectId": "sub_2heqck4uzcl",
+        "slotKey": "6:p3",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-11-07T09:30:00.000Z"
+      },
+      {
+        "id": "rec_extutlxuzco",
+        "date": "2026-11-10",
+        "subjectId": "sub_4coerk9uzcl",
+        "slotKey": "2:p1",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-11-10T09:30:00.000Z"
+      },
+      {
+        "id": "rec_il4ptqsuzco",
+        "date": "2026-11-10",
+        "subjectId": "sub_2heqck4uzcl",
+        "slotKey": "2:p2",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-11-10T09:30:00.000Z"
+      },
+      {
+        "id": "rec_42ybe8quzco",
+        "date": "2026-11-10",
+        "subjectId": "sub_hawx8esuzcl",
+        "slotKey": "2:p3",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-11-10T09:30:00.000Z"
+      },
+      {
+        "id": "rec_8qgslfguzco",
+        "date": "2026-11-10",
+        "subjectId": "sub_7ht74cduzcl",
+        "slotKey": "2:p5",
+        "kind": "lab",
+        "status": "present",
+        "note": "",
+        "at": "2026-11-10T09:30:00.000Z"
+      },
+      {
+        "id": "rec_d6fet9uuzco",
+        "date": "2026-11-12",
+        "subjectId": "sub_2heqck4uzcl",
+        "slotKey": "4:p1",
+        "kind": "lecture",
+        "status": "absent",
+        "note": "",
+        "at": "2026-11-12T09:30:00.000Z"
+      },
+      {
+        "id": "rec_z9bk6h9uzco",
+        "date": "2026-11-12",
+        "subjectId": "sub_hawx8esuzcl",
+        "slotKey": "4:p2",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-11-12T09:30:00.000Z"
+      },
+      {
+        "id": "rec_aje3jx9uzco",
+        "date": "2026-11-12",
+        "subjectId": "sub_a2ezalkuzcl",
+        "slotKey": "4:p3",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-11-12T09:30:00.000Z"
+      },
+      {
+        "id": "rec_wdsbj3suzco",
+        "date": "2026-11-12",
+        "subjectId": "sub_wr1rzysuzcl",
+        "slotKey": "4:p4",
+        "kind": "lecture",
+        "status": "present",
+        "note": "",
+        "at": "2026-11-12T09:30:00.000Z"
+      },
+      {
+        "id": "rec_kwrh6g8uzco",
+        "date": "2026-11-05",
+        "subjectId": "sub_4coerk9uzcl",
         "slotKey": null,
         "kind": "extra",
         "status": "present",
         "note": "Makeup class",
-        "at": "2026-10-14T09:38:53.307Z"
+        "at": "2026-12-17T07:06:56.760Z"
       },
       {
-        "id": "rec_96oef033v23",
-        "date": "2026-10-05",
-        "subjectId": "sub_j9ik8v83v20",
+        "id": "rec_js0r6h8uzco",
+        "date": "2026-11-02",
+        "subjectId": "sub_hawx8esuzcl",
         "slotKey": null,
         "kind": "extra",
         "status": "absent",
         "note": "Extra tutorial",
-        "at": "2026-10-14T09:38:53.307Z"
+        "at": "2026-12-17T07:06:56.760Z"
       }
     ],
     "ocr": {
       "images": []
-    }
+    },
+    "demo": true
   }
 }

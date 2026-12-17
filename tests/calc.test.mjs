@@ -7,7 +7,6 @@ import assert from 'node:assert/strict';
 await import('../js/calc.js');
 await import('../js/store.js');
 await import('../js/ocr.js');
-await import('../js/manipal-calendar.js');
 await import('../js/sample-data.js');
 const { Calc, Store, Ocr, Sample } = globalThis.AD;
 
@@ -340,13 +339,21 @@ test('calendar CSV + ICS import', () => {
   assert.equal(parsed.entries[0].type, 'holiday');
 });
 
-test('JSON import understands both backups and scraper snapshots', () => {
+test('JSON import understands both backups and calendar snapshots', () => {
   const data = Store.defaults();
   const backup = Store.importJSON(Store.exportJSON(data));
   assert.equal(backup.kind, 'backup');
-  const snap = Store.importJSON(JSON.stringify(globalThis.MANIPAL_CALENDAR));
+  const snap = Store.importJSON(JSON.stringify({
+    title: 'My College Calendar',
+    semester: { name: 'Odd semester 2026', start: '2026-07-23', end: '2026-11-13' },
+    entries: [
+      { type: 'holiday', start: '2026-08-15', title: 'Independence Day' },
+      { type: 'exam', start: '2026-09-18', end: '2026-09-25', title: 'Mid-semester exams' },
+      { type: 'working-swap', start: '2026-09-10', swapDay: 6, title: 'Swapped timetable day' },
+    ],
+  }));
   assert.equal(snap.kind, 'calendar');
-  assert.ok(snap.snapshot.entries.length > 5);
+  assert.ok(snap.snapshot.entries.length > 2);
   assert.ok(snap.snapshot.entries.some((e) => e.type === 'working-swap' && e.swapDay === 6));
   assert.equal(snap.snapshot.semester.start, '2026-07-23');
 });
@@ -457,14 +464,11 @@ test('OCR calendar dates: many formats, types, and cross-year rollover', () => {
   assert.equal(swap.swapDay, 5);
 });
 
-test('bundled Manipal calendar matches the published PDF', () => {
-  const snap = globalThis.MANIPAL_CALENDAR;
-  assert.equal(snap.source.url, 'https://jaipur.manipal.edu/img/pdf/academicrules/AC-calender-2026-27.pdf');
-  assert.deepEqual(snap.semester, { name: 'Odd semester 2026', start: '2026-07-23', end: '2026-11-13' });
-  const holidays = snap.entries.filter((e) => e.type === 'holiday').map((e) => e.start);
-  for (const d of ['2026-08-15', '2026-10-02', '2026-10-20', '2026-11-08', '2026-11-09', '2026-11-11']) assert.ok(holidays.includes(d), `missing holiday ${d}`);
-  assert.equal(snap.entries.filter((e) => e.type === 'exam').length, 2);
-  assert.deepEqual(snap.entries.filter((e) => e.type === 'working-swap').map((e) => [e.start, e.swapDay]), [['2026-09-10', 6], ['2026-10-14', 6]]);
+test('sample calendar is a generic college calendar', () => {
+  const data = Sample.build('2026-10-12');
+  assert.equal(data.calendar.sources[0].title, 'Sample college calendar');
+  assert.ok(data.calendar.entries.some((e) => e.type === 'exam'));
+  assert.ok(data.calendar.entries.some((e) => e.type === 'working-swap'));
 });
 
 /* ---------- sample dataset ---------- */
@@ -480,7 +484,7 @@ test('sample data is internally consistent and exercises the real scheduler', ()
   }
   // no records on a holiday
   const holiday = data.calendar.entries.find((e) => e.type === 'holiday' && e.start > data.settings.semester.start);
-  assert.ok(holiday, 'bundled calendar supplied holidays');
+  assert.ok(holiday, 'sample calendar supplied holidays');
   assert.equal(data.records.filter((r) => r.date >= holiday.start && r.date <= (holiday.end || holiday.start)).length, 0);
   // each lab day produces exactly one record for that lab slot
   const labRecs = data.records.filter((r) => r.kind === 'lab');

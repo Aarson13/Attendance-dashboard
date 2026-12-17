@@ -1,25 +1,24 @@
 #!/usr/bin/env node
 /**
- * sync-calendar.mjs - scrape a Manipal-style academic calendar into an importable JSON snapshot.
+ * sync-calendar.mjs - turn a college academic calendar PDF or HTML page into an importable JSON
+ * snapshot.
  *
  * Why this exists: the academic calendar is the one part of the app that changes outside our
- * control, so it is refreshed by scraping the official PDF/HTML "every once in a while" instead
- * of typing dates by hand. The app itself never fetches anything - you import the JSON this
- * script writes (Calendar → Import). `--emit-js` additionally writes a plain <script> bundle so
- * the app can offer it offline / from file://.
+ * control, so it can be downloaded from a college website instead of typing dates by hand. The
+ * app itself never fetches anything - you upload the JSON this script writes in Calendar →
+ * Upload your college calendar. Works best with month-grid PDFs and is only a helper; CSV, .ics
+ * and image upload work directly in the app for any college.
  *
  * Usage:
- *   node scripts/sync-calendar.mjs --url <pdf-or-html-url> --label muj-2026-27 \
- *        [--year 2026] [--first-month JULY] [--out data/] [--emit-js js/manipal-calendar.js] [--title "..."]
+ *   node scripts/sync-calendar.mjs --url <pdf-or-html-url> --label my-college-2026-27 \
+ *        [--year 2026] [--first-month JULY] [--out data/] [--title "..."]
  *
- * Examples:
- *   npm run sync:calendar -- --url "https://jaipur.manipal.edu/img/pdf/academicrules/AC-calender-2026-27.pdf" \
- *        --label muj-2026-27 --emit-js js/manipal-calendar.js
- *   npm run sync:calendar -- --url "https://www.manipal.edu/content/dam/manipal/mu/mit/documents/academic-calendar/Academic%20Calendar%2025-26.pdf" \
- *        --label mit-2025-26
+ * Example:
+ *   npm run sync:calendar -- --url "https://yourcollege.edu/academic-calendar.pdf" \
+ *        --label my-college-2026-27 --title "My College Academic Calendar 2026-27"
  *
- * Output: data/<label>.json (importable), data/<label>.days.txt (raw day-by-day dump for review),
- * and optionally a JS bundle. Always eyeball the dump before trusting a new snapshot - the parser
+ * Output: data/<label>.json (upload it in the app's Calendar tab) and data/<label>.days.txt (raw
+ * day-by-day dump for review). Always check the dump before trusting a new snapshot - the parser
  * prints warnings for duplicates and misses instead of silently guessing.
  */
 import fs from 'node:fs';
@@ -235,8 +234,8 @@ function buildSnapshot({ days, label, title, url, kind }) {
 async function main() {
   const args = parseArgs(process.argv.slice(2));
   if (!args.url) {
-    const url = 'https://jaipur.manipal.edu/img/pdf/academicrules/AC-calender-2026-27.pdf';
-    console.error(`No --url given. Example:\n  node scripts/sync-calendar.mjs --url "${url}" --label muj-2026-27 --year 2026 --emit-js js/manipal-calendar.js`);
+    const url = 'https://yourcollege.edu/academic-calendar.pdf';
+    console.error(`No --url given. Example:\n  node scripts/sync-calendar.mjs --url "${url}" --label my-college-2026-27 --year 2026`);
     process.exit(2);
   }
   const label = String(args.label || 'calendar');
@@ -266,17 +265,6 @@ async function main() {
   console.log(`semesters: ${snap.semesters.map((s) => `${s.name} ${s.start}..${s.end}`).join(' | ') || 'none'}`);
   if (snap.notes.length) console.log(`notes:\n  ${snap.notes.join('\n  ')}`);
 
-  if (args['emit-js']) {
-    const out = String(args['emit-js']);
-    fs.mkdirSync(path.dirname(out), { recursive: true });
-    fs.writeFileSync(
-      out,
-      `/* Calendar snapshot scraped by scripts/sync-calendar.mjs on ${snap.source.fetchedAt}.\n` +
-        ` * Source: ${snap.source.url}\n * Regenerate: npm run sync:calendar -- --url "${snap.source.url}" --label ${label} --emit-js ${out}\n */\n` +
-        `(typeof window !== 'undefined' ? window : globalThis).MANIPAL_CALENDAR = ${JSON.stringify(snap, null, 2)};\n`,
-    );
-    console.log(`wrote ${out} (offline <script> bundle)`);
-  }
 }
 
 main().catch((err) => {

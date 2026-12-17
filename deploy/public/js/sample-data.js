@@ -1,7 +1,7 @@
 /* sample-data.js - the demo dataset behind Settings → "Load sample data".
  * It is generated from the same engine the app uses (AD.Calc) so the demo exercises real
- * scheduling: holidays from the bundled Manipal calendar, the two swapped "Friday timetable" days,
- * labs counting once, cancellations and medical leave.
+ * scheduling: holidays and exam windows from a generic sample college calendar, swapped timetable
+ * days, labs counting once, cancellations and medical leave.
  */
 (function (global) {
   'use strict';
@@ -38,22 +38,61 @@
     return ((h >>> 0) % 10000) / 10000;
   }
 
-  function bundledCalendar() {
-    const snap = global.MANIPAL_CALENDAR;
-    if (snap && Store) {
-      const conv = Store.snapshotToCalendar(snap);
-      return { sources: [conv.source], entries: conv.entries, semester: conv.semester };
-    }
-    return { sources: [], entries: [], semester: null };
+  // A generic college calendar used only by the in-memory demo. Real users upload their own.
+  const SAMPLE_CALENDAR_ENTRIES = [
+    { type: 'holiday', start: '2026-08-15', title: 'Independence Day' },
+    { type: 'holiday', start: '2026-08-28', title: 'Raksha Bandhan' },
+    { type: 'holiday', start: '2026-09-04', title: 'Janmashtami' },
+    { type: 'working-swap', start: '2026-09-10', swapDay: 6, title: 'Swapped timetable day' },
+    { type: 'exam', start: '2026-09-18', end: '2026-09-25', title: 'Mid-semester exams' },
+    { type: 'holiday', start: '2026-10-02', title: 'Gandhi Jayanti' },
+    { type: 'working-swap', start: '2026-10-14', swapDay: 6, title: 'Swapped timetable day' },
+    { type: 'holiday', start: '2026-10-20', title: 'Dussehra' },
+    { type: 'holiday', start: '2026-11-08', title: 'Diwali' },
+    { type: 'holiday', start: '2026-11-09', title: 'Govardhan Puja' },
+    { type: 'holiday', start: '2026-11-11', title: 'Bhai Dooj' },
+    { type: 'exam', start: '2026-11-18', end: '2026-12-02', title: 'End-semester exams' },
+    { type: 'holiday', start: '2026-12-25', title: 'Christmas' },
+    { type: 'holiday', start: '2027-01-14', title: 'Makar Sankranti' },
+    { type: 'holiday', start: '2027-01-26', title: 'Republic Day' },
+    { type: 'holiday', start: '2027-03-22', title: 'Holi' },
+  ];
+
+  function sampleCalendar() {
+    const source = { id: Store.uid('src'), title: 'Sample college calendar', url: '', fetchedAt: '2026-07-23', kind: 'sample' };
+    const entries = SAMPLE_CALENDAR_ENTRIES.map((e) => ({
+      id: Store.uid('cal'),
+      type: e.type,
+      start: e.start,
+      end: e.end || e.start,
+      title: e.title,
+      swapDay: e.swapDay || null,
+      sourceId: source.id,
+    }));
+    return {
+      sources: [source],
+      entries,
+      semester: { name: 'Odd semester 2026', start: '2026-07-23', end: '2026-11-13' },
+    };
+  }
+
+  /** True for a dataset built by Sample.build, including copies saved by an older version. */
+  function isDemo(data) {
+    if (!data || typeof data !== 'object') return false;
+    if (data.demo === true) return true;
+    const subjects = Array.isArray(data.subjects) ? data.subjects : [];
+    if (subjects.length !== SUBJECTS.length) return false;
+    return SUBJECTS.every((sample) => subjects.some((s) => s && s.code === sample.code && s.name === sample.name));
   }
 
   function build(todayStr) {
     const data = Store.defaults();
-    const cal = bundledCalendar();
+    data.demo = true;
+    const cal = sampleCalendar();
     data.settings.semester = {
-      name: cal.semester && cal.semester.name ? cal.semester.name : 'Odd semester 2026',
-      start: (cal.semester && cal.semester.start) || '2026-07-23',
-      end: (cal.semester && cal.semester.end) || '2026-11-13',
+      name: cal.semester.name,
+      start: cal.semester.start,
+      end: cal.semester.end,
     };
     data.settings.theme = 'dark';
     data.calendar.sources = cal.sources;
@@ -111,7 +150,7 @@
     return Store.normalize(data);
   }
 
-  const api = { build };
+  const api = { build, isDemo };
   global.AD = global.AD || {};
   global.AD.Sample = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;

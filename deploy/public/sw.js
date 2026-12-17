@@ -10,7 +10,7 @@
 // v5: the sync client is cloud-only now (js/sync.js replaces js/github.js), so an installed
 // shell has to be replaced rather than reused.
 // v4: quick add (the natural-language timetable entry) joined the shell.
-const VERSION = 'v5';
+const VERSION = 'v6';
 const SHELL = `attendance-shell-${VERSION}`;
 const RUNTIME = `attendance-runtime-${VERSION}`;
 const SHELL_FILES = [
@@ -18,7 +18,6 @@ const SHELL_FILES = [
   'styles.css',
   'manifest.webmanifest',
   'icon.svg',
-  'js/manipal-calendar.js',
   'js/calc.js',
   'js/store.js',
   'js/sync.js',

@@ -10,7 +10,6 @@ import path from 'node:path';
 
 await import('../js/calc.js');
 await import('../js/store.js');
-await import('../js/manipal-calendar.js');
 await import('../js/sample-data.js');
 
 const { Store, Sample } = globalThis.AD;

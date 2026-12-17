@@ -247,24 +247,41 @@
     // answers /app.html?demo=1 with a 301 to /app and drops the query - the fragment is kept.
     const wantsDemo = new URLSearchParams(global.location.search).get('demo') === '1' || global.location.hash.replace('#', '') === 'demo';
 
+    if (wantsDemo) {
+      // View demo is always an in-memory, view-only copy: it never reads or writes the user's
+      // cloud space, so pressing Get started later still opens an empty tracker.
+      S.readOnly = true;
+      S.data = A.Sample.build(Ui.todayISO());
+      App.applyTheme();
+      App.render(true);
+      return;
+    }
+
     if (!Sync.isConfigured()) {
-      // Opened straight from disk: there is no same-origin database to talk to. The sample (if it
-      // was asked for) runs in memory and says so on every save.
+      // Opened straight from disk: there is no same-origin database to talk to.
       S.readOnly = true;
       if (legacy && (legacy.subjects.length || legacy.records.length)) S.data = legacy;
-      if (wantsDemo) S.data = A.Sample.build(Ui.todayISO());
       App.applyTheme();
       App.render(true);
       Ui.toast('Opened from a file - open the hosted site and your attendance is saved automatically.', 'info', 12000);
       return;
     }
 
+    let staleDemo = false;
     try {
       const pulled = await Sync.pull();
       lastPullAt = Date.now();
       S.readOnly = false;
-      if (pulled.doc) S.data = Store.normalize(pulled.doc.data);
-      if (pulled.images && pulled.images.data) S.data.ocr.images = pulled.images.data.slice(0, 2);
+      if (pulled.doc) {
+        const doc = Store.normalize(pulled.doc.data);
+        if (A.Sample.isDemo(doc)) {
+          staleDemo = true;
+          S.data = Store.defaults();
+        } else {
+          S.data = doc;
+          if (pulled.images && pulled.images.data) S.data.ocr.images = pulled.images.data.slice(0, 2);
+        }
+      }
     } catch (err) {
       S.readOnly = true;
       Ui.toast(`<b>Could not load your data.</b> ${Ui.esc(err.message)}`, 'bad', 15000);
@@ -274,6 +291,7 @@
       // Fold the old device copy into the database document (union by id, the database values win),
       // push it, and only then drop it from this browser.
       S.data = Sync.merge(legacy, S.data);
+      staleDemo = false;
       const count = legacy.records.length;
       Sync.queueSync(S.data, { message: `Import ${count} earlier mark${count === 1 ? '' : 's'} from this browser` })
         .then(() => {
@@ -286,8 +304,9 @@
     App.applyTheme();
     App.render(true);
 
-    if (wantsDemo && !S.readOnly) {
-      setTimeout(() => Ui.actions['load-sample'](), 350);
+    if (staleDemo && !S.readOnly) {
+      // Remove the old saved demo from this space so Get started opens empty from now on.
+      Sync.queueSync(S.data, { message: 'Clear sample data for a fresh start' }).catch(() => undefined);
     } else if (!S.data.subjects.length && !S.data.records.length && !S.readOnly) {
       setTimeout(() => Ui.toast('Saving is live - every tap is stored in the cloud database. Start with <b>Subjects</b>, or load the sample semester from <b>Settings</b>.', 'info', 9000), 700);
     }

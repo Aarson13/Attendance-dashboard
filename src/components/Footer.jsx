@@ -19,6 +19,7 @@ export default function Footer() {
             Reports
           </a>
         </nav>
+        <p className="w-full text-center text-xs text-muted">Created by Aaradhya</p>
       </div>
     </footer>
   );
